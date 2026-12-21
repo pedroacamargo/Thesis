@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  21 DEC 2026 13:12
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  21 DEC 2026 14:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1416,36 +1416,33 @@ Chapter 1.
 
 ]
 Chapter 2.
+[3
+
+]) (./chapters/ProblemAndThreatModel.tex [4]
+Chapter 3.
 \@gls@deffile=\write12
 \openout12 = `dissertation.glsdefs'.
 
-[3
-
-]) (./chapters/ProblemAndChallenges.tex [4]
-Chapter 3.
 File: images/UM.jpg Graphic file (type bmp)
 <images/UM.jpg>
-File: images/UM.jpg Graphic file (type bmp)
-<images/UM.jpg>
-File: images/UM.jpg Graphic file (type bmp)
-<images/UM.jpg>
-) (./chapters/PlannedSchedule.tex [5
+) (build/dissertation.bbl [5
 
-]
-Chapter 4.
-) (build/dissertation.bbl [6
+] [6]
+Underfull \hbox (badness 1009) in paragraph at lines 19--22
+[]\TU/NewsGotT.ttf(1)/m/n/12 Android Developers.  PackageManager: hasSigningCertificate, c.  URL [][]$[][][][][] [] [] [] [][][][][][][][][] []
+ []
 
-]) [7
+[7
 
-]
+] [8]) [9]
 runsystem(makeindex dissertation.idx)...executed safely (allowed).
 
- (build/dissertation.ind) [8
+ (build/dissertation.ind) [10
 
 
-] [9
+] (./covers/BackCover.tex [11
 
-] (./covers/BackCover.tex [10
+] [12
 
 ] [1]) (build/dissertation.aux)
  ***********
@@ -1453,15 +1450,15 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `dissertation.out' has not changed.
-(rerunfilecheck)             Checksum: DC924DE9323A19556750D448CD4400EF;1948.
+(rerunfilecheck)             Checksum: BBE403D6AA9DE67EBB3A4782C72FD625;3268.
  ) 
 Here is how much of TeX's memory you used:
- 44819 strings out of 470146
- 952819 string characters out of 5477171
- 1540428 words of memory out of 5000000
- 72661 multiletter control sequences out of 15000+600000
- 635865 words of font info for 100 fonts, out of 8000000 for 9000
+ 44685 strings out of 470146
+ 950320 string characters out of 5477171
+ 1551428 words of memory out of 5000000
+ 72536 multiletter control sequences out of 15000+600000
+ 633538 words of font info for 87 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
- 113i,9n,132p,2606b,468s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 113i,9n,132p,2606b,556s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on build/dissertation.xdv (20 pages, 82536 bytes).
+Output written on build/dissertation.xdv (22 pages, 138444 bytes).

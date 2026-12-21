@@ -1,35 +1,33 @@
 # Fdb version 4
-["bibtex build/dissertation"] 1797858766.30431 "build/dissertation.aux" "build/dissertation.bbl" "build/dissertation" 1797858767.56929 0
-  "./dissertation.bib" 1797858708.83637 1230 76a2bd415e95456d1e7d10ffd6d3dd55 ""
+["bibtex build/dissertation"] 1797862353.4644 "build/dissertation.aux" "build/dissertation.bbl" "build/dissertation" 1797862354.54447 0
+  "./dissertation.bib" 1797862300.21687 7323 8a0d25b6b1847d7c26c620d33e57dd10 ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/natbib/plainnat.bst" 1233624470 26816 ffe5423d2019860bad9f54bc402fac15 ""
-  "build/dissertation.aux" 1797858767.43052 3118 816f907014ee8fb711ac7b802edd4ec9 "xelatex"
+  "build/dissertation.aux" 1797862354.40973 4977 2fa3cf622448494015b4c45abfef3a98 "xelatex"
   (generated)
   "build/dissertation.bbl"
   "build/dissertation.blg"
   (rewritten before read)
-["makeindex build/dissertation.idx"] 1797858765.1289 "build/dissertation.idx" "build/dissertation.ind" "build/dissertation" 1797858767.56921 0
-  "build/dissertation.idx" 1797858767.42252 163 47396603fc58eafed0df2e0524693c0c "xelatex"
+["makeindex build/dissertation.idx"] 1797859417.11427 "build/dissertation.idx" "build/dissertation.ind" "build/dissertation" 1797862354.54441 0
+  "build/dissertation.idx" 1797862354.27273 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
   (generated)
   "build/dissertation.ilg"
   "build/dissertation.ind"
   (rewritten before read)
-["xdvipdfmx"] 1797858767.53869 "build/dissertation.xdv" "dissertation.pdf" "dissertation" 1797858767.57211 0
-  "build/dissertation.xdv" 1797858767.43152 82536 cfd0fe1fa3e0f19e1a9c3b20259a786e "xelatex"
+["xdvipdfmx"] 1797862354.5137 "build/dissertation.xdv" "dissertation.pdf" "dissertation" 1797862354.54658 0
+  "build/dissertation.xdv" 1797862354.41173 138444 5f635235834e7df28d8359085acdf88f "xelatex"
   (generated)
   "dissertation.pdf"
   (rewritten before read)
-["xelatex"] 1797858766.32648 "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" "build/dissertation.xdv" "dissertation" 1797858767.56937 0
+["xelatex"] 1797862353.48628 "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" "build/dissertation.xdv" "dissertation" 1797862354.54452 0
   "/etc/texmf/web2c/texmf.cnf" 1794078023.30671 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" 1797858766.11696 1917 01051ddfa323d3883ca7f429e748d4c5 ""
+  "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" 1797862351.18674 1895 765e897cdcae15a21c64156263056c94 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136768653 1528 f853c4d1b4e0550255e02831fdc8496f ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm" 1246382020 916 f87d7c45f9c908e672703b83b72241a3 ""
-  "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam5.tfm" 1246382020 924 9904cf1d39e9767e7a3622f2a125a565 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam7.tfm" 1246382020 928 2dc8d444221b7a635bb58038579b861a ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm" 1246382020 908 2921f8a10601f252058503cc6570e581 ""
-  "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm5.tfm" 1246382020 940 75ac932a52f80982a9f8ea75d03a34cf ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm" 1246382020 940 228d6584342e91276bf566bcf9716b83 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmex10.tfm" 1136768653 992 662f679a0b3d2d53c1b94050fdaa3f50 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm" 1136768653 1524 4414a8315f39513458b80dfc63bff03a ""
@@ -42,9 +40,7 @@
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1136768653 1116 933a60c408fc0a863a92debe84b2d294 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1136768653 1120 8b7d695260f3cff42e636090a8002094 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/stmaryrd/stmary10.tfm" 1302307949 848 f478e0761563bbc369eca609a1741348 ""
-  "/usr/share/texlive/texmf-dist/fonts/tfm/public/stmaryrd/stmary5.tfm" 1302307949 848 e1bc58a31b9ed9c3729ffea165acfaac ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/stmaryrd/stmary6.tfm" 1302307949 848 068dd119e13b75777e62821af7d4f2a6 ""
-  "/usr/share/texlive/texmf-dist/fonts/tfm/public/stmaryrd/stmary7.tfm" 1302307949 848 26631fcb3e4cb6757598b9cda7967b63 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/stmaryrd/stmary8.tfm" 1302307949 848 6125cdd3627e68d3db8013b98e587508 ""
   "/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf" 1496785618 7008 9ff5fdcc865b01beca2b0fe4a46231d4 ""
   "/usr/share/texlive/texmf-dist/tex/generic/babel-portuges/portuguese.ldf" 1625860693 6599 898431e984e4e8b6d8aa6cdcb036f8db ""
@@ -267,25 +263,24 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1769369718 41603 27f93b3067076450172040dcd57ca8b3 ""
   "/var/lib/texmf/web2c/xetex/xelatex.fmt" 1797855849 4458117 598378f9d9156c9fb56672ebff4e3412 ""
   "build/dissertation.acr" 0 -1 0 ""
-  "build/dissertation.aux" 1797858767.43052 3118 816f907014ee8fb711ac7b802edd4ec9 "xelatex"
-  "build/dissertation.bbl" 1797858766.31849 704 7e49c92ed2742570335b54ffa900aeb8 "bibtex build/dissertation"
+  "build/dissertation.aux" 1797862354.40973 4977 2fa3cf622448494015b4c45abfef3a98 "xelatex"
+  "build/dissertation.bbl" 1797862353.48026 7294 cc821e05a078f111f80575c2dc222a03 "bibtex build/dissertation"
   "build/dissertation.gls" 0 -1 0 ""
-  "build/dissertation.glsdefs" 1797858767.43152 3487 d5007814eeeea6a6ad5cdd091ca67e43 "xelatex"
-  "build/dissertation.ind" 1797858765.14372 243 645a8f4a7d6f7def96b334303c7e293e "makeindex build/dissertation.idx"
-  "build/dissertation.lof" 1797858767.43152 195 02224074deafac993fd88190e265dd42 "xelatex"
-  "build/dissertation.lot" 1797858767.43152 201 ebdf54fa887e496e87e943aa3b41cc00 "xelatex"
-  "build/dissertation.out" 1797858767.43152 1948 dc924de9323a19556750d448cd4400ef "xelatex"
-  "build/dissertation.toc" 1797858767.43152 1114 b2846c6548c8d8f0b0c1ea609de97996 "xelatex"
-  "chapters/Introduction.tex" 1797857945.63164 608 bfd1a73e0140eabcfeeea2dbdb685ac1 ""
-  "chapters/PlannedSchedule.tex" 1797855329.68364 841 efe45e78012b7edac3fae3850c30d37a ""
-  "chapters/ProblemAndChallenges.tex" 1797855329.68392 1081 e276dfd91969a1168c3d3deedcabe6eb ""
-  "chapters/StateOfTheArt.tex" 1797858580.60204 1787 20583cd582f90f5a0421b4c5a246ef49 ""
+  "build/dissertation.glsdefs" 1797862354.41173 1020 5d594c7f1c2de639121d66f4cf6ebe47 "xelatex"
+  "build/dissertation.ind" 1797859417.12787 0 d41d8cd98f00b204e9800998ecf8427e "makeindex build/dissertation.idx"
+  "build/dissertation.lof" 1797862354.41173 175 437526c3c7fb55e8ea39d6674e4a7dd7 "xelatex"
+  "build/dissertation.lot" 1797862354.41173 181 0af0e632f54714e6adc8cbb68ef4ef48 "xelatex"
+  "build/dissertation.out" 1797862354.41073 3268 bbe403d6aa9de67ebb3a4782c72fd625 "xelatex"
+  "build/dissertation.toc" 1797862354.41073 1413 ba16b5f045fdf9b5532cd8130feb0071 "xelatex"
+  "chapters/Introduction.tex" 1797859406.39898 801 c16db05e2d64d2fb7a091fc15cc79cb8 ""
+  "chapters/ProblemAndThreatModel.tex" 1797859807.70236 2122 21987880a341d2dd1be668b73a0356ad ""
+  "chapters/StateOfTheArt.tex" 1797859323.94025 3883 a639ebd00ba00ddf2bab39fc1f84514e ""
   "covers/BackCover.tex" 1797858105.75897 323 177e8fde00065a996b082ac96a0b4f68 ""
   "covers/Covers.tex" 1797855329.68541 677 665ca2fcded7ed2ca80a6058b73cc11b ""
   "dissertation.acr" 0 -1 0 ""
   "dissertation.gls" 0 -1 0 ""
   "dissertation.sty" 1797855329.68585 4144 b5bc6cf2f7b9cca40bf01b2e8349f0a8 ""
-  "dissertation.tex" 1797858766.11696 1917 01051ddfa323d3883ca7f429e748d4c5 ""
+  "dissertation.tex" 1797862351.18674 1895 765e897cdcae15a21c64156263056c94 ""
   "images/CCBY.png" 1797855329.68651 5980 c0073af0ea68a8a57ddd233bb3891625 ""
   "images/UM.jpg" 1797855329.68766 68370 339f740ea56b0084807d1f1bbb1aad52 ""
   "images/logos/EE.jpg" 1797855329.68856 82672 9f13d02b3acd9912b15e3d5bcdba9b8d ""

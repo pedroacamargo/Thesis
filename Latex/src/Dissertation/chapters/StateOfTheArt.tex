@@ -1,59 +1,82 @@
 \chapter{State of the Art}
 
-State of the art review; related work.
+\section{Security of Offline-First Android Applications}
 
-\section{Citations}
-Example of a citation: \cite{GRM97}, cf. this entry in the \texttt{dissertation.bib} file.
-Another way of citing is \citep{KeR88}.
+Explain why licence decisions and data processing happen locally, what trust assumptions follow, and why licence enforcement and data confidentiality are separate security objectives. Introduce only the Android components needed to understand the rest of the chapter.
 
-\section{Mathematical expressions}
-The mass-energy equivalence is described by the famous equation
-\begin{equation}
-E=mc^2
-\end{equation}
-discovered in 1905 by Albert Einstein. 
-In natural units ($c = 1$), the formula expresses the identity
-\[
-E=m
-\]
+\section{Code Obfuscation and Software Analysability}
 
-\section{Footnotes}
-This is a footnote example\footnote{The quick brown fox jumps over the lazy dog.}.
+Use Collberg and Thomborson to introduce software protection, then Schrittwieser et al. to discuss how the literature evaluates obfuscation. Narrow to R8. Explain renaming, shrinking, and optimisation separately so that changes in APK size or performance can later be interpreted against the actual build configuration.
 
-\section{Acronyms and Glossary}
-\newacronym{gcd}{GCD}{Greatest Common Divisor}
-\newacronym{lcm}{LCM}{Least Common Multiple}
-\newglossaryentry{maths}
-{
-    name=mathematics,
-    description={Mathematics is what mathematicians do}
-}
-\newglossaryentry{latex}
-{
-    name=latex,
-    description={Is a markup language specially suited for 
-scientific documents}
-}
-\newglossaryentry{formula}
-{
-    name=formula,
-    description={A mathematical expression}
-}
+\section{APK Signing and Local Integrity Verification}
 
-Given a set of numbers, there are elementary methods to compute 
-its \acrlong{gcd}, which is abbreviated \acrshort{gcd}. This process 
-is similar to that used for the \acrfull{lcm}.
+Explain Android’s platform-level APK signature verification and the purpose of an app checking its own signing certificate against an expected identity. Review what assurance a local check is intended to provide and the assumptions that limit it.
 
-The \Gls{latex} typesetting markup language is specially suitable 
-for documents that include \gls{maths}. \Glspl{formula} are rendered 
-properly an easily once one gets used to the commands.
+\section{Local Data Confidentiality and Android Keystore}
 
-\section{Index}
+Distinguish data at rest, data in use, and key material. Explain the role of non-exportable keys, key-use authorisation, and the reported security level of the key. Use these distinctions to motivate measuring protection of stored data separately from exposure during normal processing.
 
-In this example, several keywords\index{keywords} will be used 
-which are important and deserve to appear in the Index\index{Index}.
+\section{Empirical Evaluation of Client-Side Protections}
 
-Terms like generate\index{generate} and some \index{others} will also 
-show up. Terms in the index can also be nested \index{Index!nested}.
+Compare how prior studies measure protection effectiveness and cost. Extract the baseline, evaluation objective, evaluator knowledge, time or effort measures, stopping criteria, and implementation or performance overhead. Use OWASP MASVS and MASTG as references for security controls and testing terminology.
 
-Cf. the \texttt{dissertation.bib} file to see some index definitions like \uminho{UMinho}.
+\section{Summary of the State of the Art}
+
+Bring the literature together. Identify which findings apply to your offline-first case, which depend on different assumptions, and which measurements your Kouci-based evaluation will contribute. Scope any claim about a research gap to the literature you actually reviewed.
+
+
+% \section{Citations}
+% Example of a citation: \cite{GRM97}, cf. this entry in the \texttt{dissertation.bib} file.
+% Another way of citing is \citep{KeR88}.
+
+% \section{Mathematical expressions}
+% The mass-energy equivalence is described by the famous equation
+% \begin{equation}
+% E=mc^2
+% \end{equation}
+% discovered in 1905 by Albert Einstein. 
+% In natural units ($c = 1$), the formula expresses the identity
+% \[
+% E=m
+% \]
+
+% \section{Footnotes}
+% This is a footnote example\footnote{The quick brown fox jumps over the lazy dog.}.
+
+% \section{Acronyms and Glossary}
+% \newacronym{gcd}{GCD}{Greatest Common Divisor}
+% \newacronym{lcm}{LCM}{Least Common Multiple}
+% \newglossaryentry{maths}
+% {
+%     name=mathematics,
+%     description={Mathematics is what mathematicians do}
+% }
+% \newglossaryentry{latex}
+% {
+%     name=latex,
+%     description={Is a markup language specially suited for 
+% scientific documents}
+% }
+% \newglossaryentry{formula}
+% {
+%     name=formula,
+%     description={A mathematical expression}
+% }
+
+% Given a set of numbers, there are elementary methods to compute 
+% its \acrlong{gcd}, which is abbreviated \acrshort{gcd}. This process 
+% is similar to that used for the \acrfull{lcm}.
+
+% The \Gls{latex} typesetting markup language is specially suitable 
+% for documents that include \gls{maths}. \Glspl{formula} are rendered 
+% properly an easily once one gets used to the commands.
+
+% \section{Index}
+
+% In this example, several keywords\index{keywords} will be used 
+% which are important and deserve to appear in the Index\index{Index}.
+
+% Terms like generate\index{generate} and some \index{others} will also 
+% show up. Terms in the index can also be nested \index{Index!nested}.
+
+% Cf. the \texttt{dissertation.bib} file to see some index definitions like \uminho{UMinho}.

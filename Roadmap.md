@@ -36,12 +36,12 @@
 
 ### Monday, December 21st - Reorganization
 
-- [ ] Review the detailed dissertation proposal.
-- [ ] Review the completed STRIDE threat model.
+- [x] Review the detailed dissertation proposal.
+- [x] Review the completed STRIDE threat model.
 - [ ] Review existing article summaries.
 - [ ] Organize references into a BibTeX file.
-- [ ] Create the preliminary dissertation LaTeX project.
-- [ ] Create the document structure.
+- [x] Create the preliminary dissertation LaTeX project.
+- [x] Create the document structure.
 - [ ] Write the research problem in one paragraph.
 - [ ] Define the main research questions.
 - [ ] Identify missing knowledge required for the state of the art.

@@ -1,19 +1,124 @@
-\begin{thebibliography}{2}
+\begin{thebibliography}{20}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
   \providecommand{\doi}[1]{doi: #1}\else
   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 
-\bibitem[Goossens et~al.(1997)Goossens, Rahtz, and Mittelbach]{GRM97}
-Michel Goossens, Sebastian Rahtz, and Frank Mittelbach.
-\newblock \emph{The LaTeX Graphics Companion}.
-\newblock Addison-Wesley, 1997.
-\newblock ISBN 0-201-85469-4.
+\bibitem[{Android Developers}({\natexlab{a}})]{androidKeystore}
+{Android Developers}.
+\newblock {Android} {Keystore} system, {\natexlab{a}}.
+\newblock URL \url{https://developer.android.com/privacy-and-security/keystore}.
 
-\bibitem[Kernighan and Ritchie(1988)]{KeR88}
-B.W. Kernighan and D.M. Ritchie.
-\newblock \emph{The C Programming Language (ANSI C)}.
-\newblock Prentice Hall Software series, 2nd edition, 1988.
+\bibitem[{Android Developers}({\natexlab{b}})]{androidR8}
+{Android Developers}.
+\newblock Enable app optimization with {R8}, {\natexlab{b}}.
+\newblock URL \url{https://developer.android.com/topic/performance/app-optimization/enable-app-optimization}.
+
+\bibitem[{Android Developers}({\natexlab{c}})]{androidSigningCertificate}
+{Android Developers}.
+\newblock {PackageManager}: {hasSigningCertificate}, {\natexlab{c}}.
+\newblock URL \url{https://developer.android.com/reference/android/content/pm/PackageManager}.
+
+\bibitem[Barak et~al.(2001)Barak, Goldreich, Impagliazzo, Rudich, Sahai, Vadhan, and Yang]{B002}
+Boaz Barak, Oded Goldreich, Russell Impagliazzo, Steven Rudich, Amit Sahai, Salil~P. Vadhan, and Ke~Yang.
+\newblock On the (im)possibility of obfuscating programs.
+\newblock In \emph{Advances in Cryptology --- CRYPTO 2001}, pages 1--18, 2001.
+\newblock \doi{10.1007/3-540-44647-8_1}.
+
+\bibitem[Collberg et~al.(1997)Collberg, Thomborson, and Low]{B001}
+Christian Collberg, Clark Thomborson, and Douglas Low.
+\newblock A taxonomy of obfuscating transformations.
+\newblock Technical Report 148, Department of Computer Science, University of Auckland, 1997.
+
+\bibitem[Collberg and Thomborson(2002)]{P001}
+Christian~S. Collberg and Clark Thomborson.
+\newblock Watermarking, tamper-proofing, and obfuscation: Tools for software protection.
+\newblock \emph{IEEE Transactions on Software Engineering}, 28\penalty0 (8):\penalty0 735--746, 2002.
+\newblock \doi{10.1109/TSE.2002.1027797}.
+
+\bibitem[Ebad et~al.(2021)Ebad, Darem, and Abawajy]{P008}
+Shouki~A. Ebad, Abdulbasit~A. Darem, and Jemal~H. Abawajy.
+\newblock Measuring software obfuscation quality---a systematic literature review.
+\newblock \emph{IEEE Access}, 9, 2021.
+\newblock \doi{10.1109/ACCESS.2021.3094517}.
+
+\bibitem[Guo et~al.(2022)Guo, Liu, Zhang, Hu, and Lu]{P011}
+Runsheng Guo, Qichao Liu, Man Zhang, Ning Hu, and Hui Lu.
+\newblock A survey of obfuscation and deobfuscation techniques in {Android} code protection.
+\newblock In \emph{7th IEEE International Conference on Data Science in Cyberspace (DSC)}. IEEE, 2022.
+\newblock \doi{10.1109/DSC55868.2022.00013}.
+
+\bibitem[Haupert et~al.(2018)Haupert, Maier, Schneider, Kirsch, and M{\"u}ller]{B003}
+Vincent Haupert, Dominik~Christian Maier, Nicolas Schneider, Julian Kirsch, and Tilo M{\"u}ller.
+\newblock Honey, i shrunk your app security: The state of {Android} app hardening.
+\newblock In \emph{Detection of Intrusions and Malware, and Vulnerability Assessment}, pages 69--91, 2018.
+\newblock \doi{10.1007/978-3-319-93411-2_4}.
+
+\bibitem[Hosseinzadeh et~al.(2018)Hosseinzadeh, Rauti, Laur{\'e}n, M{\"a}kel{\"a}, Holvitie, Hyrynsalmi, and Lepp{\"a}nen]{P009}
+Shohreh Hosseinzadeh, Sampsa Rauti, Samuel Laur{\'e}n, Jari-Matti M{\"a}kel{\"a}, Johannes Holvitie, Sami Hyrynsalmi, and Ville Lepp{\"a}nen.
+\newblock Diversification and obfuscation techniques for software security: A systematic literature review.
+\newblock \emph{Information and Software Technology}, 104:\penalty0 72--93, 2018.
+\newblock \doi{10.1016/j.infsof.2018.07.007}.
+
+\bibitem[Li et~al.(2017)Li, Bissyand{\'e}, Papadakis, Rasthofer, Bartel, Octeau, Klein, and Traon]{P010}
+Li~Li, Tegawend{\'e}~F. Bissyand{\'e}, Mike Papadakis, Siegfried Rasthofer, Alexandre Bartel, Damien Octeau, Jacques Klein, and Yves~Le Traon.
+\newblock Static analysis of {Android} apps: A systematic literature review.
+\newblock \emph{Information and Software Technology}, 88:\penalty0 67--95, 2017.
+\newblock \doi{10.1016/j.infsof.2017.04.001}.
+
+\bibitem[{OWASP Foundation}()]{owaspMastg}
+{OWASP Foundation}.
+\newblock {OWASP} mobile application security testing guide ({MASTG}).
+\newblock URL \url{https://mas.owasp.org/MASTG/}.
+
+\bibitem[Schleier et~al.(2024)Schleier, Holguera, Beckers, Mueller, Willemsen, and {OWASP community}]{P003}
+Sven Schleier, Carlos Holguera, Jeroen Beckers, Bernhard Mueller, Jeroen Willemsen, and {OWASP community}.
+\newblock {OWASP} mobile application security verification standard ({MASVS}).
+\newblock OWASP Foundation, 2024.
+\newblock URL \url{https://github.com/OWASP/owasp-masvs/releases/tag/v2.1.0}.
+\newblock Version 2.1.0.
+
+\bibitem[Schrittwieser et~al.(2016)Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl]{P002}
+Sebastian Schrittwieser, Stefan Katzenbeisser, Johannes Kinder, Georg Merzdovnik, and Edgar Weippl.
+\newblock Protecting software through obfuscation: Can it keep pace with progress in code analysis?
+\newblock \emph{ACM Computing Surveys}, 49\penalty0 (1):\penalty0 4:1--4:37, 2016.
+\newblock \doi{10.1145/2886012}.
+
+\bibitem[Sihag et~al.(2021)Sihag, Vardhan, and Singh]{P004}
+Vikas Sihag, Manu Vardhan, and Pradeep Singh.
+\newblock A survey of {Android} application and malware hardening.
+\newblock \emph{Computer Science Review}, 39:\penalty0 100365, 2021.
+\newblock \doi{10.1016/j.cosrev.2021.100365}.
+
+\bibitem[Steinb{\"o}ck et~al.(2025)Steinb{\"o}ck, Troost, van Beijnum, Seredynski, Bos, Lindorfer, and Continella]{P006}
+Magdalena Steinb{\"o}ck, Jens Troost, Wilco van Beijnum, Jan Seredynski, Herbert Bos, Martina Lindorfer, and Andrea Continella.
+\newblock {SoK}: Hardening techniques in the mobile ecosystem --- are we there yet?
+\newblock In \emph{IEEE European Symposium on Security and Privacy (Euro S\&P)}, pages 789--806. IEEE, 2025.
+\newblock \doi{10.1109/EuroSP63326.2025.00050}.
+
+\bibitem[Sutter et~al.(2025)Sutter, Schrittwieser, Coppens, and Kochberger]{P005}
+Bjorn~De Sutter, Sebastian Schrittwieser, Bart Coppens, and Patrick Kochberger.
+\newblock Evaluation methodologies in software protection research.
+\newblock \emph{ACM Computing Surveys}, 57\penalty0 (4):\penalty0 86:1--86:41, 2025.
+\newblock \doi{10.1145/3702314}.
+
+\bibitem[Wu et~al.(2026)Wu, Liu, Lin, Zhao, Zhou, Wu, and Hong]{P013}
+Yiming Wu, Zhuowu Liu, Yanjie Lin, Binbin Zhao, Chunyi Zhou, Tiejun Wu, and Zhen Hong.
+\newblock {Android} app repackaging detection: A comprehensive survey.
+\newblock \emph{Cyber Security and Applications}, 4:\penalty0 100124, 2026.
+\newblock \doi{10.1016/j.csa.2026.100124}.
+
+\bibitem[Xu et~al.(2020)Xu, Zhou, Ming, and Lyu]{P012}
+Hui Xu, Yangfan Zhou, Jiang Ming, and Michael Lyu.
+\newblock Layered obfuscation: A taxonomy of software obfuscation techniques for layered security.
+\newblock \emph{Cybersecurity}, 3:\penalty0 9, 2020.
+\newblock \doi{10.1186/s42400-020-00049-3}.
+
+\bibitem[Zhang et~al.(2021)Zhang, Breitinger, Luechinger, and O'Shaughnessy]{P007}
+Xiaolu Zhang, Frank Breitinger, Engelbert Luechinger, and Stephen O'Shaughnessy.
+\newblock {Android} application forensics: A survey of obfuscation, obfuscation detection and deobfuscation techniques and their impact on investigations.
+\newblock \emph{Forensic Science International: Digital Investigation}, 39:\penalty0 301285, 2021.
+\newblock \doi{10.1016/j.fsidi.2021.301285}.
 
 \end{thebibliography}
