@@ -79,10 +79,10 @@ Sven Schleier, Carlos Holguera, Jeroen Beckers, Bernhard Mueller, Jeroen Willems
 \newblock URL \url{https://github.com/OWASP/owasp-masvs/releases/tag/v2.1.0}.
 \newblock Version 2.1.0.
 
-\bibitem[Schrittwieser et~al.(2016)Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl]{P002}
+\bibitem[Schrittwieser et~al.(2016)Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl]{schrittwieser2016obfuscation}
 Sebastian Schrittwieser, Stefan Katzenbeisser, Johannes Kinder, Georg Merzdovnik, and Edgar Weippl.
 \newblock Protecting software through obfuscation: Can it keep pace with progress in code analysis?
-\newblock \emph{ACM Computing Surveys}, 49\penalty0 (1):\penalty0 4:1--4:37, 2016.
+\newblock \emph{ACM Computing Surveys}, 49\penalty0 (1), April 2016.
 \newblock \doi{10.1145/2886012}.
 
 \bibitem[Sihag et~al.(2021)Sihag, Vardhan, and Singh]{P004}

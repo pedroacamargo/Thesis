@@ -38,16 +38,18 @@
 
 - [x] Review the detailed dissertation proposal.
 - [x] Review the completed STRIDE threat model.
-- [ ] Review existing article summaries.
-- [ ] Organize references into a BibTeX file.
+- [x] Review existing article summaries.
+- [x] Organize references into a BibTeX file.
 - [x] Create the preliminary dissertation LaTeX project.
 - [x] Create the document structure.
-- [ ] Write the research problem in one paragraph.
-- [ ] Define the main research questions.
-- [ ] Identify missing knowledge required for the state of the art.
+- [x] Write the research problem in one paragraph.
+- [x] Define the main research questions.
+- [x] Identify missing knowledge required for the state of the art.
 
 **Deliverable:** `Preliminary dissertation skeleton and organized bibliography.`
 ### Tuesday, December 22nd - Software Protection Fundamentals
+
+Study the following concepts:
 
 - [ ] Software protection.
 - [ ] White-box attacker models.
@@ -57,6 +59,18 @@
 - [ ] Software encryption.
 - [ ] Static versus dynamic protection.
 - [ ] Fundamental limitations of client-side security.
+
+| Topic                    | What you need to establish                                         |
+| ------------------------ | ------------------------------------------------------------------ |
+| Software protection      | Why client-side protection is difficult                            |
+| Threat modeling          | What capabilities the attacker possesses                           |
+| Obfuscation              | How code transformations affect analysis                           |
+| Anti-tampering           | How applications detect unauthorized modifications                 |
+| Reverse engineering      | How attackers analyze protected applications                       |
+| Android security         | What protection mechanisms Android provides                        |
+| Cryptographic protection | What Keystore protects and what it cannot protect                  |
+| Experimental methodology | How protection effectiveness can be evaluated                      |
+| AI-assisted RE           | How emerging analysis techniques might affect existing protections |
 
 Review the two fundamental papers from your proposal:
 

@@ -521,11 +521,18 @@ INPUT build/dissertation.lot
 INPUT build/dissertation.lot
 INPUT build/dissertation.lot
 OUTPUT build/dissertation.lot
+INPUT build/dissertation.acr
+INPUT build/dissertation.acr
+INPUT build/dissertation.acr
+INPUT build/dissertation.gls
+INPUT build/dissertation.gls
+INPUT build/dissertation.gls
 INPUT ./chapters/Introduction.tex
 INPUT ./chapters/Introduction.tex
 INPUT ./chapters/Introduction.tex
 INPUT ./chapters/Introduction.tex
 INPUT chapters/Introduction.tex
+OUTPUT build/dissertation.glsdefs
 INPUT ./chapters/StateOfTheArt.tex
 INPUT ./chapters/StateOfTheArt.tex
 INPUT ./chapters/StateOfTheArt.tex
@@ -536,7 +543,6 @@ INPUT ./chapters/ProblemAndThreatModel.tex
 INPUT ./chapters/ProblemAndThreatModel.tex
 INPUT ./chapters/ProblemAndThreatModel.tex
 INPUT chapters/ProblemAndThreatModel.tex
-OUTPUT build/dissertation.glsdefs
 INPUT ./images/UM.jpg
 INPUT ./images/UM.jpg
 INPUT ./images/UM.jpg

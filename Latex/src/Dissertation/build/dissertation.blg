@@ -9,24 +9,24 @@ Warning--empty year in androidSigningCertificate
 Warning--empty year in owaspMastg
 You've used 20 entries,
             2773 wiz_defined-function locations,
-            734 strings with 9219 characters,
-and the built_in function-call counts, 10900 in all, are:
-= -- 944
+            733 strings with 9270 characters,
+and the built_in function-call counts, 10809 in all, are:
+= -- 932
 > -- 808
 < -- 9
 + -- 274
 - -- 252
-* -- 961
-:= -- 1716
+* -- 952
+:= -- 1706
 add.period$ -- 78
 call.type$ -- 20
 change.case$ -- 144
 chr.to.int$ -- 18
 cite$ -- 44
-duplicate$ -- 418
-empty$ -- 765
+duplicate$ -- 417
+empty$ -- 755
 format.name$ -- 274
-if$ -- 2244
+if$ -- 2224
 int.to.chr$ -- 3
 int.to.str$ -- 1
 missing$ -- 14
@@ -38,14 +38,14 @@ purify$ -- 124
 quote$ -- 0
 skip$ -- 353
 stack$ -- 0
-substring$ -- 297
-swap$ -- 48
+substring$ -- 269
+swap$ -- 49
 text.length$ -- 4
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 220
 warning$ -- 4
-while$ -- 83
+while$ -- 81
 width$ -- 0
 write$ -- 294
 (There were 4 warnings)

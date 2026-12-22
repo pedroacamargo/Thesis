@@ -1,6 +1,18 @@
 \chapter{Introduction}
 
-Context and motivation, research questions, scope, contributions, and dissertation outline. In your current draft, expand Objectives into explicit questions about licence enforcement, data confidentiality, and defender cost.
+\newacronym{mate}{MATE}{Man at The End}
+
+An attacker who controls the device on which an application runs can inspect its code, modify the application, and observe its execution. This threat model, commonly known as \gls{mate}, is particularly relevant to offline-first Android applications, which must make some licensing decisions and process sensitive data locally without continuous access to a trusted server. For developers, the practical question is how much additional effort client-side protections impose on an attacker and what those protections cost in implementation time, APK size, and runtime performance, since complete prevention of attacks is impossible in the current \gls{soa}. This dissertation examines that trade-off using an Android testbed based on \emph{Kouci}, an offline-first water polo analytics application. It evaluates client-side protections against two objectives: activating a paid feature without a valid licence and recovering a complete scouting dataset in plaintext.
+
+This chapter introduces the context and motivation for the dissertation, outlines its objectives and research questions.
+
+\enumerate{
+\item What trade-offs arise between attacker effort and defender cost when applying client-side protections to offline-first Android applications?
+\item In an offline-first Android application, how does the observed effort required to achieve a defined attacker objective vary between baseline and protected builds, and what costs do those protections impose on the developer?
+\item What learning and integration effort does each protection require, and how does each protected build differ from the baseline in APK size, application startup time, and data-access latency?
+\item Under the defined man-at-the-end threat model, how does the observed effort required to activate a paid feature without a valid licence differ between the baseline build, a build with R8 obfuscation, and a build with local APK signing-certificate verification?
+\item How does the observed effort required to obtain the complete synthetic scouting dataset in plaintext differ between a build that stores it in plaintext and one that uses Android Keystore-backed encryption, when data at rest and data in use are assessed separately?
+}
 
 \section{Context and Motivation}
 The context of this dissertation is the development of offline-first Android applications. These applications must execute business

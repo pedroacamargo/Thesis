@@ -1,3 +1,31 @@
+\glsdefs@newdocentry{mate}%
+{%
+name={\acronymfont {\glsentryshort {mate}}},%
+sort={MATE},%
+type={acronym},%
+first={MATE},%
+firstplural={MATEs},%
+text={MATE},%
+plural={MATEs},%
+description={Man at The End},%
+descriptionplural={Man at The End},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Man at The End},%
+longplural={Man at The Ends},%
+short={MATE},%
+shortplural={MATEs},%
+counter={page},%
+parent={},%
+%
+}%
+
 \glsdefs@newdocentry{pdr}%
 {%
 name={\acronymfont {\glsentryshort {pdr}}},%
