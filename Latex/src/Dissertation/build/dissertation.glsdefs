@@ -26,6 +26,90 @@ parent={},%
 %
 }%
 
+\glsdefs@newdocentry{sp}%
+{%
+name={\acronymfont {\glsentryshort {sp}}},%
+sort={SP},%
+type={acronym},%
+first={SP},%
+firstplural={SPs},%
+text={SP},%
+plural={SPs},%
+description={Software Protection},%
+descriptionplural={Software Protection},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Software Protection},%
+longplural={Software Protections},%
+short={SP},%
+shortplural={SPs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{re}%
+{%
+name={\acronymfont {\glsentryshort {re}}},%
+sort={RE},%
+type={acronym},%
+first={RE},%
+firstplural={REs},%
+text={RE},%
+plural={REs},%
+description={Reverse Engineering},%
+descriptionplural={Reverse Engineering},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Reverse Engineering},%
+longplural={Reverse Engineerings},%
+short={RE},%
+shortplural={REs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{io}%
+{%
+name={\acronymfont {\glsentryshort {io}}},%
+sort={iO},%
+type={acronym},%
+first={iO},%
+firstplural={iOs},%
+text={iO},%
+plural={iOs},%
+description={Indistinguishability Obfuscation},%
+descriptionplural={Indistinguishability Obfuscation},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Indistinguishability Obfuscation},%
+longplural={Indistinguishability Obfuscations},%
+short={iO},%
+shortplural={iOs},%
+counter={page},%
+parent={},%
+%
+}%
+
 \glsdefs@newdocentry{pdr}%
 {%
 name={\acronymfont {\glsentryshort {pdr}}},%

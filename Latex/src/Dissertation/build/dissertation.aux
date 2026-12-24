@@ -17,57 +17,101 @@
 \HyPL@Entry{1<</S/D>>}
 \HyPL@Entry{2<</S/D>>}
 \HyPL@Entry{3<</S/r>>}
-\HyPL@Entry{9<</S/D>>}
+\HyPL@Entry{10<</S/D>>}
 \@writefile{toc}{\contentsline {part}{I\hspace  {1em}Introductory Material}{1}{part.1}\protected@file@percent }
+\citation{P001,P002,androidSigningCertificate,androidKeystore}
 \@writefile{toc}{\contentsline {chapter}{\numberline {1}Introduction}{2}{chapter.1}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\@writefile{toc}{\contentsline {section}{\numberline {1.1}Context and Motivation}{3}{section.1.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {1.2}Objectives}{3}{section.1.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\numberline {2}State of the Art}{4}{chapter.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.1}Context and Motivation}{2}{section.1.1}\protected@file@percent }
+\citation{P005}
+\@writefile{toc}{\contentsline {section}{\numberline {1.2}Objective}{3}{section.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.3}Research Questions}{4}{section.1.3}\protected@file@percent }
+\citation{P001}
+\citation{B004}
+\citation{P005}
+\@writefile{toc}{\contentsline {chapter}{\numberline {2}State of the Art}{5}{chapter.2}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\@writefile{toc}{\contentsline {section}{\numberline {2.1}Security of Offline-First Android Applications}{4}{section.2.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}Client-Side Protections}{4}{subsection.2.1.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}Android Architecture and Security Model}{4}{subsection.2.1.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.2}Code Obfuscation and Software Analysability}{4}{section.2.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.1}Obfuscation Techniques}{5}{subsection.2.2.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.2}R8}{5}{subsection.2.2.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.3}APK Signing and Local Integrity Verification}{5}{section.2.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.4}Local Data Confidentiality and Android Keystore}{5}{section.2.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.5}Empirical Evaluation of Client-Side Protections}{5}{section.2.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.6}Summary of the State of the Art}{5}{section.2.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.1}Software Protection Fundamentals}{5}{section.2.1}\protected@file@percent }
+\newlabel{sec:software-protection-fundamentals}{{2.1}{5}{Software Protection Fundamentals}{section.2.1}{}}
+\newlabel{sec:software-protection-fundamentals@cref}{{[section][1][2]2.1}{[1][5][]5}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}The man-at-the-end threat model}{5}{subsection.2.1.1}\protected@file@percent }
+\citation{P002}
+\citation{P002}
+\citation{P002,P005}
+\citation{P002}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}Software Analysis Categories}{6}{subsection.2.1.2}\protected@file@percent }
+\citation{P001}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.3}Attacker's goals}{7}{subsection.2.1.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Code analysis categories by analyst objective}}{7}{table.caption.9}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:analysis-categories-by-objective}{{1}{7}{Code analysis categories by analyst objective}{table.caption.9}{}}
+\newlabel{tab:analysis-categories-by-objective@cref}{{[table][1][]1}{[1][7][]7}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.2}Security of Offline-First Android Applications}{7}{section.2.2}\protected@file@percent }
+\citation{P002}
+\citation{B001,P002}
+\citation{P001,P002}
+\citation{B001}
+\citation{B001,P002}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.1}Code obfuscation}{8}{subsection.2.2.1}\protected@file@percent }
+\newlabel{subsec:code-obfuscation}{{2.2.1}{8}{Code obfuscation}{subsection.2.2.1}{}}
+\newlabel{subsec:code-obfuscation@cref}{{[subsection][1][2,2]2.2.1}{[1][8][]8}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{}{8}{subsection.2.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{}{8}{subsection.2.2.1}\protected@file@percent }
+\citation{P002}
+\citation{androidR8}
+\citation{P002}
+\citation{P002}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.2}Obfuscation Techniques}{9}{subsection.2.2.2}\protected@file@percent }
+\newlabel{subsec:obfuscation-techniques}{{2.2.2}{9}{Obfuscation Techniques}{subsection.2.2.2}{}}
+\newlabel{subsec:obfuscation-techniques@cref}{{[subsection][2][2,2]2.2.2}{[1][9][]9}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.3}Indistinguishability Obfuscation}{9}{subsection.2.2.3}\protected@file@percent }
+\newlabel{subsec:indistinguishability-obfuscation}{{2.2.3}{9}{Indistinguishability Obfuscation}{subsection.2.2.3}{}}
+\newlabel{subsec:indistinguishability-obfuscation@cref}{{[subsection][3][2,2]2.2.3}{[1][9][]9}{}{}{}}
+\citation{P001}
+\citation{P001}
+\citation{androidSigningCertificate}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.4}R8}{10}{subsection.2.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.5}Tamper-Proofing}{10}{subsection.2.2.5}\protected@file@percent }
+\newlabel{subsec:tamper-proofing}{{2.2.5}{10}{Tamper-Proofing}{subsection.2.2.5}{}}
+\newlabel{subsec:tamper-proofing@cref}{{[subsection][5][2,2]2.2.5}{[1][10][]10}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.3}APK Signing and Local Integrity Verification}{11}{section.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.4}Local Data Confidentiality and Android Keystore}{11}{section.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.5}Empirical Evaluation of Client-Side Protections}{11}{section.2.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.6}Summary of the State of the Art}{11}{section.2.6}\protected@file@percent }
 \bibstyle{plainnat}
 \citation{*}
 \bibdata{dissertation}
-\@writefile{toc}{\contentsline {chapter}{\numberline {3}Problem Definition and Threat Model}{6}{chapter.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {3}Problem Definition and Threat Model}{12}{chapter.3}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\@writefile{toc}{\contentsline {section}{\numberline {3.1}Threat Model}{6}{section.3.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {3.2}Proposed Testbed and Evaluation Methodology}{6}{section.3.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {3.3}Planned Schedule}{6}{section.3.3}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Activities Plan}}{6}{table.caption.9}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Caption}}{7}{figure.caption.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.1}Threat Model}{12}{section.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.2}Proposed Testbed and Evaluation Methodology}{12}{section.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.3}Planned Schedule}{12}{section.3.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Activities Plan}}{12}{table.caption.10}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Caption}}{13}{figure.caption.11}\protected@file@percent }
 \bibcite{androidKeystore}{{1}{a}{{Android Developers}}{{}}}
 \bibcite{androidR8}{{2}{b}{{Android Developers}}{{}}}
 \bibcite{androidSigningCertificate}{{3}{c}{{Android Developers}}{{}}}
 \bibcite{B002}{{4}{2001}{{Barak et~al.}}{{Barak, Goldreich, Impagliazzo, Rudich, Sahai, Vadhan, and Yang}}}
 \bibcite{B001}{{5}{1997}{{Collberg et~al.}}{{Collberg, Thomborson, and Low}}}
 \bibcite{P001}{{6}{2002}{{Collberg and Thomborson}}{{}}}
-\bibcite{P008}{{7}{2021}{{Ebad et~al.}}{{Ebad, Darem, and Abawajy}}}
-\bibcite{P011}{{8}{2022}{{Guo et~al.}}{{Guo, Liu, Zhang, Hu, and Lu}}}
-\bibcite{B003}{{9}{2018}{{Haupert et~al.}}{{Haupert, Maier, Schneider, Kirsch, and M{\"u}ller}}}
-\bibcite{P009}{{10}{2018}{{Hosseinzadeh et~al.}}{{Hosseinzadeh, Rauti, Laur{\'e}n, M{\"a}kel{\"a}, Holvitie, Hyrynsalmi, and Lepp{\"a}nen}}}
-\bibcite{P010}{{11}{2017}{{Li et~al.}}{{Li, Bissyand{\'e}, Papadakis, Rasthofer, Bartel, Octeau, Klein, and Traon}}}
-\bibcite{owaspMastg}{{12}{}{{OWASP Foundation}}{{}}}
-\bibcite{P003}{{13}{2024}{{Schleier et~al.}}{{Schleier, Holguera, Beckers, Mueller, Willemsen, and {OWASP community}}}}
-\bibcite{schrittwieser2016obfuscation}{{14}{2016}{{Schrittwieser et~al.}}{{Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl}}}
-\bibcite{P004}{{15}{2021}{{Sihag et~al.}}{{Sihag, Vardhan, and Singh}}}
-\bibcite{P006}{{16}{2025}{{Steinb{\"o}ck et~al.}}{{Steinb{\"o}ck, Troost, van Beijnum, Seredynski, Bos, Lindorfer, and Continella}}}
-\bibcite{P005}{{17}{2025}{{Sutter et~al.}}{{Sutter, Schrittwieser, Coppens, and Kochberger}}}
-\bibcite{P013}{{18}{2026}{{Wu et~al.}}{{Wu, Liu, Lin, Zhao, Zhou, Wu, and Hong}}}
-\bibcite{P012}{{19}{2020}{{Xu et~al.}}{{Xu, Zhou, Ming, and Lyu}}}
-\bibcite{P007}{{20}{2021}{{Zhang et~al.}}{{Zhang, Breitinger, Luechinger, and O'Shaughnessy}}}
-\@writefile{toc}{\contentsline {part}{II\hspace  {1em}Appendices}{11}{part.2}\protected@file@percent }
-\HyPL@Entry{21<</S/D>>}
-\gdef \@abspage@last{22}
+\bibcite{B004}{{7}{2025}{{De~Sutter}}{{}}}
+\bibcite{P008}{{8}{2021}{{Ebad et~al.}}{{Ebad, Darem, and Abawajy}}}
+\bibcite{P011}{{9}{2022}{{Guo et~al.}}{{Guo, Liu, Zhang, Hu, and Lu}}}
+\bibcite{B003}{{10}{2018}{{Haupert et~al.}}{{Haupert, Maier, Schneider, Kirsch, and M{\"u}ller}}}
+\bibcite{P009}{{11}{2018}{{Hosseinzadeh et~al.}}{{Hosseinzadeh, Rauti, Laur{\'e}n, M{\"a}kel{\"a}, Holvitie, Hyrynsalmi, and Lepp{\"a}nen}}}
+\bibcite{P010}{{12}{2017}{{Li et~al.}}{{Li, Bissyand{\'e}, Papadakis, Rasthofer, Bartel, Octeau, Klein, and Traon}}}
+\bibcite{owaspMastg}{{13}{}{{OWASP Foundation}}{{}}}
+\bibcite{P003}{{14}{2024}{{Schleier et~al.}}{{Schleier, Holguera, Beckers, Mueller, Willemsen, and {OWASP community}}}}
+\bibcite{P002}{{15}{2016}{{Schrittwieser et~al.}}{{Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl}}}
+\bibcite{P004}{{16}{2021}{{Sihag et~al.}}{{Sihag, Vardhan, and Singh}}}
+\bibcite{P006}{{17}{2025}{{Steinb{\"o}ck et~al.}}{{Steinb{\"o}ck, Troost, van Beijnum, Seredynski, Bos, Lindorfer, and Continella}}}
+\bibcite{P005}{{18}{2025}{{Sutter et~al.}}{{Sutter, Schrittwieser, Coppens, and Kochberger}}}
+\bibcite{P013}{{19}{2026}{{Wu et~al.}}{{Wu, Liu, Lin, Zhao, Zhou, Wu, and Hong}}}
+\bibcite{P012}{{20}{2020}{{Xu et~al.}}{{Xu, Zhou, Ming, and Lyu}}}
+\bibcite{P007}{{21}{2021}{{Zhang et~al.}}{{Zhang, Breitinger, Luechinger, and O'Shaughnessy}}}
+\@writefile{toc}{\contentsline {part}{II\hspace  {1em}Appendices}{17}{part.2}\protected@file@percent }
+\HyPL@Entry{28<</S/D>>}
+\gdef \@abspage@last{29}

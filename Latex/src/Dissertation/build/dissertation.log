@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  22 DEC 2026 01:09
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  23 DEC 2026 23:48
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1383,26 +1383,26 @@ LaTeX Font Info:    Trying to load font information for U+stmry on input line 21
 
 ]) [2
 
-] (build/dissertation.toc)
+] (build/dissertation.toc [3
+
+])
 \tf@toc=\write9
 \openout9 = `dissertation.toc'.
 
- [3
-
-] (build/dissertation.lof)
+ [4] (build/dissertation.lof)
 \tf@lof=\write10
 \openout10 = `dissertation.lof'.
 
- [4
+ [5
 
 
 ] (build/dissertation.lot)
 \tf@lot=\write11
 \openout11 = `dissertation.lot'.
 
- [5
+ [6
 
-] (build/dissertation.acr) (build/dissertation.gls) [6
+] (build/dissertation.acr) (build/dissertation.gls) [7
 
 
 
@@ -1416,25 +1416,35 @@ Chapter 1.
 
 [2
 
-]) (./chapters/StateOfTheArt.tex [3]
+] [3]) (./chapters/StateOfTheArt.tex [4]
 Chapter 2.
-[4
+[5
 
-]) (./chapters/ProblemAndThreatModel.tex [5]
+] [6] [7] [8] [9] [10]) (./chapters/ProblemAndThreatModel.tex [11]
 Chapter 3.
 File: images/UM.jpg Graphic file (type bmp)
 <images/UM.jpg>
-) (build/dissertation.bbl [6
+) (build/dissertation.bbl [12
 
-] [7] [8
+] [13]
+Underfull \hbox (badness 1009) in paragraph at lines 19--22
+[]\TU/NewsGotT.ttf(1)/m/n/12 Android Developers.  PackageManager: hasSigningCertificate, c.  URL [][]$[][][][][] [] [] [] [][][][][][][][][] []
+ []
 
-] [9]) [10]
+
+Underfull \hbox (badness 1117) in paragraph at lines 41--45
+[]\TU/NewsGotT.ttf(1)/m/n/12 Bjorn De Sutter.  A new framework of software obfuscation evaluation criteria.  arXiv preprint
+ []
+
+[14
+
+] [15]) [16]
 runsystem(makeindex dissertation.idx)...executed safely (allowed).
 
- (build/dissertation.ind) [11
+ (build/dissertation.ind) [17
 
 
-] (./covers/BackCover.tex [12
+] (./covers/BackCover.tex [18
 
 ] [1]) (build/dissertation.aux)
  ***********
@@ -1442,15 +1452,15 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `dissertation.out' has not changed.
-(rerunfilecheck)             Checksum: A44B0594365A37B6076D6D2EEE280412;3964.
+(rerunfilecheck)             Checksum: CB88576E819B1E0875F5EC073AEA5D95;4683.
  ) 
 Here is how much of TeX's memory you used:
- 44733 strings out of 470146
- 951220 string characters out of 5477171
- 1549427 words of memory out of 5000000
- 72578 multiletter control sequences out of 15000+600000
- 633538 words of font info for 87 fonts, out of 8000000 for 9000
+ 44864 strings out of 470146
+ 953321 string characters out of 5477171
+ 1550428 words of memory out of 5000000
+ 72703 multiletter control sequences out of 15000+600000
+ 636163 words of font info for 101 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
- 113i,9n,132p,2606b,557s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 113i,15n,132p,2606b,593s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on build/dissertation.xdv (22 pages, 169620 bytes).
+Output written on build/dissertation.xdv (29 pages, 358780 bytes).

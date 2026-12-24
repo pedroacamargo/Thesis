@@ -1,4 +1,4 @@
-\begin{thebibliography}{20}
+\begin{thebibliography}{21}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -36,6 +36,12 @@ Christian~S. Collberg and Clark Thomborson.
 \newblock Watermarking, tamper-proofing, and obfuscation: Tools for software protection.
 \newblock \emph{IEEE Transactions on Software Engineering}, 28\penalty0 (8):\penalty0 735--746, 2002.
 \newblock \doi{10.1109/TSE.2002.1027797}.
+
+\bibitem[De~Sutter(2025)]{B004}
+Bjorn De~Sutter.
+\newblock A new framework of software obfuscation evaluation criteria.
+\newblock arXiv preprint arXiv:2502.14093, 2025.
+\newblock URL \url{https://arxiv.org/abs/2502.14093}.
 
 \bibitem[Ebad et~al.(2021)Ebad, Darem, and Abawajy]{P008}
 Shouki~A. Ebad, Abdulbasit~A. Darem, and Jemal~H. Abawajy.
@@ -79,7 +85,7 @@ Sven Schleier, Carlos Holguera, Jeroen Beckers, Bernhard Mueller, Jeroen Willems
 \newblock URL \url{https://github.com/OWASP/owasp-masvs/releases/tag/v2.1.0}.
 \newblock Version 2.1.0.
 
-\bibitem[Schrittwieser et~al.(2016)Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl]{schrittwieser2016obfuscation}
+\bibitem[Schrittwieser et~al.(2016)Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl]{P002}
 Sebastian Schrittwieser, Stefan Katzenbeisser, Johannes Kinder, Georg Merzdovnik, and Edgar Weippl.
 \newblock Protecting software through obfuscation: Can it keep pace with progress in code analysis?
 \newblock \emph{ACM Computing Surveys}, 49\penalty0 (1), April 2016.

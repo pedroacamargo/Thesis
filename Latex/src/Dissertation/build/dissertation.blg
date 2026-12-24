@@ -7,45 +7,45 @@ Warning--empty year in androidKeystore
 Warning--empty year in androidR8
 Warning--empty year in androidSigningCertificate
 Warning--empty year in owaspMastg
-You've used 20 entries,
+You've used 21 entries,
             2773 wiz_defined-function locations,
-            733 strings with 9270 characters,
-and the built_in function-call counts, 10809 in all, are:
-= -- 932
-> -- 808
-< -- 9
-+ -- 274
-- -- 252
-* -- 952
-:= -- 1706
-add.period$ -- 78
-call.type$ -- 20
-change.case$ -- 144
-chr.to.int$ -- 18
-cite$ -- 44
-duplicate$ -- 417
-empty$ -- 755
-format.name$ -- 274
-if$ -- 2224
+            740 strings with 9396 characters,
+and the built_in function-call counts, 11117 in all, are:
+= -- 961
+> -- 818
+< -- 10
++ -- 278
+- -- 255
+* -- 967
+:= -- 1754
+add.period$ -- 82
+call.type$ -- 21
+change.case$ -- 148
+chr.to.int$ -- 19
+cite$ -- 46
+duplicate$ -- 432
+empty$ -- 787
+format.name$ -- 278
+if$ -- 2291
 int.to.chr$ -- 3
 int.to.str$ -- 1
 missing$ -- 14
-newline$ -- 124
-num.names$ -- 80
-pop$ -- 281
+newline$ -- 130
+num.names$ -- 84
+pop$ -- 292
 preamble$ -- 1
-purify$ -- 124
+purify$ -- 127
 quote$ -- 0
-skip$ -- 353
+skip$ -- 366
 stack$ -- 0
-substring$ -- 269
-swap$ -- 49
+substring$ -- 271
+swap$ -- 50
 text.length$ -- 4
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 220
+type$ -- 231
 warning$ -- 4
-while$ -- 81
+while$ -- 84
 width$ -- 0
-write$ -- 294
+write$ -- 308
 (There were 4 warnings)

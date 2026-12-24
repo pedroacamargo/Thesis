@@ -1,23 +1,221 @@
+\newacronym{sp}{SP}{Software Protection}
+\newacronym{re}{RE}{Reverse Engineering}
+\newacronym{io}{iO}{Indistinguishability Obfuscation}
+
 \chapter{State of the Art}
 
-"In the MATE attack model, and with the current state-of-the-art in practical SP, complete prevention of attacks is impossible."
-- A New Framework of Software Obfuscation Evaluation Criteria
+\section{Software Protection Fundamentals}
+\label{sec:software-protection-fundamentals}
+
+Firstly, we must define what we mean by software protection. \cite{P001} describe software protection as the application of techniques to make software harder to understand, analyse, or modify with the end goal of protecting its intellectual property or to prevent unauthorised use. 
+
+To defend an application against a malicious client, all that is needed is to restrict the actions that the client is allowed to perform. However, the client is in control of the execution environment and can therefore observe and manipulate the application completely, this means that the client can always find a way to bypass any protection, given enough time and resources. Therefore, software protection of offline-first applications is not about making attacks impossible, but about increasing the effort required to perform them.
+
+Accordingly to \cite{B004}, In offline-first applications, with the current \gls{soa} in practical \gls{sp}, complete prevention of attacks is impossible. To prevent attacks, the software must be executed in a trusted environment, which is not the case for offline-first applications. 
+
+An \emph{Analyst} is a person who attempts to understand, analyse, or modify software. An analyst may be a legitimate user, a developer, or an attacker. The term \emph{attacker} is used to refer to an analyst who attempts to bypass protections for unauthorised use.
+
+\subsection{The man-at-the-end threat model}
+
+A \emph{threat model} describes what a system is intended to protect, which adversary it is expected to resist, and the conditions under which its security claims apply. It identifies the assets and their relevant security properties, specifies the adversary's objectives and capabilities, and states which components and security boundaries are assumed to remain trustworthy. 
+
+In the \gls{mate} threat model, the adversary is the user of the application, who has complete control over the execution environment. The adversary can observe and manipulate the application and its data, and can use any tools or techniques available to them. The goal of software protection in this model is to increase the effort required for the adversary to achieve their objectives, rather than to make attacks impossible \cite{P005}.
+
+\subsection{Software Analysis Categories}
+
+A deployed application can be analysed by a variety of techniques and an attacker may use any combination of them. \cite{P002} describe a framework for software analysis that categorises techniques to different levels, an analyst can use different analyses depending on their goal and their available resources and time.
+
+Schrittwieser et al.\ \cite[Section~2.2]{P002} distinguish \textbf{4} categories of code analysis: \emph{pattern matching}, \emph{automated static analysis}, \emph{automated dynamic analysis}, and \emph{human-assisted analysis}. For example, an analyst investigating a single application can devote substantial effort to understanding its behaviour, whereas an antivirus vendor processing large numbers of samples needs techniques that are fast enough to apply at scale and produce few false positives.
+
+\emph{Pattern matching} examines a program's binary or bytecode for recognisable features, such as instruction sequences or strings that match a regular expression. 
+
+% These techniques can efficiently identify known patterns, and the matches they produce provide evidence about the program's representation.
+
+\emph{Automated static analysis} examines a program without executing it. It uses the semantics of instructions to infer properties of the program. 
+
+% For example, a disassembler can interpret branch targets to determine where execution may continue, and a static analyser can use this information to reconstruct a control-flow graph.
+
+\emph{Automated dynamic analysis} executes the program and records aspects of its behaviour, such as the actions it performs or the flow of data through it.
+
+In \emph{human-assisted analysis}, an analyst uses tools to investigate the structure and behaviour of a program. The analyst can interpret results from pattern matching, static analysis, and dynamic analysis, then use those results to decide what to examine next. Schrittwieser et al.\ describe this tool-assisted process as a typical form of \gls{re}.
+
+An evaluation of software analysis should therefore specify the analyst's objective, available techniques, and time budget when reporting the effort associated with a protection \cite{P002,P005}.
+
+\subsection{Attacker's goals}
+
+An analyst may have different objectives when analysing software, \cite{P002} describe four common objectives: locating data, locating code, extracting code, and understanding code.
+
+\emph{Locating data} is when the analyst wants to discover particular information embedded in the program, does not necessarily need to understand the entire program to recover the desired information.
+
+\emph{Locating code} is when the analyst wants to identify where a particular functionality is implemented, the goal is to locate the relevant implementation, not necessarily to understand it completely.
+
+\emph{Extracting code} is when the analyst wants to recover the actual code that implements a particular functionality, often for the purpose of reuse or further analysis.
+
+\emph{Understanding code} is when the analyst wants to comprehend the overall structure and behaviour of the program, including its data flow, control flow, and interactions with external systems.
+
+Identifying, understanding, extracting and modifying functionality are different achievements and require different levels of effort. A protection that increases the effort required to locate code may not necessarily increase the effort required to understand it, and vice versa.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{| l | c | c | c | c |}
+\hline
+\textbf{Analyst objective} &
+\shortstack{\textbf{Pattern}\\\textbf{matching}} &
+\shortstack{\textbf{Static}\\\textbf{analysis}} &
+\shortstack{\textbf{Dynamic}\\\textbf{analysis}} &
+\textbf{Human-assisted} \\
+\hline
+Locating data      & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+\hline
+Locating code      & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+\hline
+Extracting code    & \textemdash & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+\hline
+Understanding code & \textemdash & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+\hline
+\end{tabular}
+\caption{Code analysis categories by analyst objective}
+\label{tab:analysis-categories-by-objective}
+\end{table}
+
+In Table~\ref{tab:analysis-categories-by-objective}, a checkmark indicates that the analysis category can be used to achieve the analyst objective, while a dash indicates that it cannot. Pattern matching can be used only to locate data and code, but not to extract or understand code.
 
 \section{Security of Offline-First Android Applications}
 
-Explain why licence decisions and data processing happen locally, what trust assumptions follow, and why licence enforcement and data confidentiality are separate security objectives. Introduce only the Android components needed to understand the rest of the chapter.
+\cite{P001} distinguish obfuscation and tamper-proofing by the problems they address. \emph{Obfuscation} changes the representation of software to make it harder to understand while preserving the functionality required by legitimate users, it aims to mitigate \gls{re}. \emph{Tamper-proofing} seeks to detect or disrupt unauthorised modification, defending tampering. This distinction matters for software licensing because attribution, preservation of code integrity and resistance to analysis are separate properties, and each can be addressed by different techniques.
 
-\subsection{Client-Side Protections}
+% \emph{Watermarking} embeds identifying information that can support attribution of a distributed copy, with the objective to mitigate piracy.
 
-\subsection{Android Architecture and Security Model}
+\subsection{Code obfuscation}
+\label{subsec:code-obfuscation}
 
-\section{Code Obfuscation and Software Analysability}
+In commercial software, it can help protect
+proprietary algorithms and implementation details, as well as logic that enforces licensing decisions. Malware authors use similar techniques to conceal malicious behaviour and hinder analysis. These different uses motivate a common question: 
 
-Use Collberg and Thomborson to introduce software protection, then Schrittwieser et al. to discuss how the literature evaluates obfuscation. Narrow to R8. Explain renaming, shrinking, and optimisation separately so that changes in APK size or performance can later be interpreted against the actual build configuration.
+\paragraph{}
+\emph{How much resistance can
+obfuscation provide as code analysis techniques improve?} 
+\paragraph{}
+
+The answer depends on the analyst's objective and available capabilities \cite{P002}. In Kouci, licence enforcement and scouting-data processing both take place on the device during offline use. An analyst interested in either workflow may need to understand only the relevant part of the application. The practical value of obfuscation therefore depends on how much additional effort it imposes on analysis of the code relevant to that objective.
+
+A \emph{program transformation} is a rule that rewrites a program or one of its components, such as a class, method, or statement. A transformation is \emph{semantics-preserving} if the rewritten program retains the original program's observable behaviour under the assumptions used to define that behaviour. For example, an identifier-renaming transformation replaces a descriptive name with a shorter one and updates the references to that identifier. This changes the information available to a reader while preserving the behaviour of the affected code. \cite{B001,P002}.
+
+\emph{Code obfuscation} applies semantics-preserving transformations to
+make a program more difficult to understand or reverse engineer \cite{P001,P002}. Let \(P\) be a program composed of objects \(S_1,\ldots,S_k\), and let \(\mathcal{T} = \{T_1,\ldots,T_n\}\) be a set of available obfuscating transformations. Applying \(T_i\) to an object \(S_j\) produces a transformed object \(S'_j = T_i(S_j)\). Applying selected transformations produces a program \(P'\) that
+preserves the intended observable behaviour of \(P\). Obfuscation aims to increase the difficulty of analysis while keeping the resulting overhead acceptable \cite{B001}.
+
+The classical framework describes the quality of an obfuscating transformation using four criteria \cite{B001,P002}.
+
+\begin{description}
+    \item[Potency:] The extent to which the transformation increases the complexity of the program as perceived by a human analyst. Increased complexity is an indicator of potential difficulty.
+
+    \item[Resilience:] The difficulty of automatically undoing or
+    simplifying the transformation. This includes the effort required
+    to develop a suitable analysis and the computational resources
+    required to run it.
+
+    \item[Stealth:] The extent to which transformed code resembles ordinary code in the surrounding program. A transformation that
+    produces a recurring, recognisable pattern may be easier to identify.
+
+    \item[Cost:] The execution-time and space overhead introduced by the transformation. These costs can constrain which
+    transformations are suitable for a release build.
+\end{description}
 
 \subsection{Obfuscation Techniques}
+\label{subsec:obfuscation-techniques}
+
+Schrittwieser et al.\ \cite{P002} group software obfuscation techniques
+into three families.
+
+\begin{description}
+    \item[Data obfuscation] changes how program data are represented.
+    Techniques include \emph{reordering data}, \emph{encoding values} and \emph{replacing
+    stored constants with procedures} that compute them.
+
+    \item[Static code rewriting] changes the program before execution.
+    Techniques include \emph{instruction replacement}, \emph{opaque predicates},
+    \emph{insertion of dead or irrelevant code}, \emph{code reordering}, \emph{loop
+    transformations}, \emph{function splitting or recombination}, \emph{aliasing},
+    \emph{identifier renaming}, \emph{control-flow obfuscation}, \emph{parallelisation},
+    \emph{replacement of library calls}, and \emph{transformations} that obscure
+    relationships between program elements.
+
+    \item[Dynamic code rewriting] includes \emph{packing} or \emph{encryption} of
+    program code, \emph{runtime code modification}, \emph{environmental requirements},
+    \emph{hardware-assisted obfuscation}, \emph{virtualisation}, \emph{anti-debugging} and \emph{anti-disassembly}.
+\end{description}
+
+Identifier renaming is the technique most directly relevant to the R8 variant evaluated in this dissertation. R8 can also shrink and optimise code, so the configuration used in the testbed determines which transformations contribute to the observed differences in analysability, APK size, and runtime performance \cite{androidR8}.
+
+\subsection{Indistinguishability Obfuscation}
+\label{subsec:indistinguishability-obfuscation}
+
+\gls{io} is a cryptographic notion that
+defines security by comparing the obfuscations of functionally equivalent circuits. Informally, if two circuits have the same size and produce the same output for every input, the distributions of their obfuscated representations should be computationally
+indistinguishable. In other words, an efficient observer should be unable to determine which of the two circuits was obfuscated with more than a negligible advantage \cite{P002}.
+
+Virtual black-box (VBB) obfuscation asks whether information obtained
+by inspecting an obfuscated program could also be obtained through
+input--output access alone. The iO guarantee concerns a different
+question: whether the obfuscated output reveals which equivalent
+implementation was supplied. Information common to both circuits
+can be compatible with that guarantee \cite{P002}.
 
 \subsection{R8}
+
+\subsection{Tamper-Proofing}
+\label{subsec:tamper-proofing}
+
+Tamper-proofing aims to preserve software integrity by detecting
+unauthorised changes and limiting what the modified program can do
+\cite{P001}. Such changes may include altering the code that generates
+a software watermark, inserting malicious code into an executable, or
+modifying logic that enforces a security policy. A tamper-proofing
+mechanism therefore combines a check with a response. Depending on the
+part of the application being protected, the response may prevent the
+program from starting, terminate execution, or disable the affected
+functionality.
+
+\cite{P001} discuss three approaches to
+detecting or preventing tampering.
+
+\begin{description}
+    \item[Executable integrity checking] verifies that selected code
+    or executable regions match an expected release. A cryptographic
+    hash such as SHA-256 can produce a digest of the bytes being
+    checked. The verifier compares this digest with a trusted reference
+    value. The assurance provided by the check depends on the integrity
+    of both the verifier and the reference value.
+
+    \item[Program or result checking] verifies that intermediate
+    results satisfy properties expected of a correct computation.
+    For example, a check can verify that the values produced at a
+    particular stage satisfy an invariant. This approach can detect
+    modifications that cause the checked property to fail, so its
+    coverage depends on the properties selected and where they are
+    checked.
+
+    \item[Executable encryption] stores or distributes code as
+    ciphertext and decrypts it when needed for execution. Encryption
+    protects the confidentiality of the code. To detect unauthorised
+    changes, the loading mechanism must also verify the code's
+    integrity and reject altered content. The assurance of this
+    approach depends on how the key and the code responsible for
+    verification and decryption are protected.
+\end{description}
+
+In this dissertation, the tamper-proofing variant checks the signing
+certificate of the installed Android package against the expected
+signing identity. Android verifies the package signature, while the
+application-level check enforces a policy about which signer is
+acceptable \cite{androidSigningCertificate}. The check is intended
+to detect a package re-signed with an unexpected key. Its contribution
+to protecting Kouci's offline licence workflow depends on whether the
+check and its response execute as intended under the stated threat
+model.
+
 
 \section{APK Signing and Local Integrity Verification}
 

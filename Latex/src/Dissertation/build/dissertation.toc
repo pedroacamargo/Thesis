@@ -1,21 +1,28 @@
 \babel@toc {english}{}\relax 
 \contentsline {part}{I\hspace {1em}Introductory Material}{1}{part.1}%
 \contentsline {chapter}{\numberline {1}Introduction}{2}{chapter.1}%
-\contentsline {section}{\numberline {1.1}Context and Motivation}{3}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Objectives}{3}{section.1.2}%
-\contentsline {chapter}{\numberline {2}State of the Art}{4}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Security of Offline-First Android Applications}{4}{section.2.1}%
-\contentsline {subsection}{\numberline {2.1.1}Client-Side Protections}{4}{subsection.2.1.1}%
-\contentsline {subsection}{\numberline {2.1.2}Android Architecture and Security Model}{4}{subsection.2.1.2}%
-\contentsline {section}{\numberline {2.2}Code Obfuscation and Software Analysability}{4}{section.2.2}%
-\contentsline {subsection}{\numberline {2.2.1}Obfuscation Techniques}{5}{subsection.2.2.1}%
-\contentsline {subsection}{\numberline {2.2.2}R8}{5}{subsection.2.2.2}%
-\contentsline {section}{\numberline {2.3}APK Signing and Local Integrity Verification}{5}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Local Data Confidentiality and Android Keystore}{5}{section.2.4}%
-\contentsline {section}{\numberline {2.5}Empirical Evaluation of Client-Side Protections}{5}{section.2.5}%
-\contentsline {section}{\numberline {2.6}Summary of the State of the Art}{5}{section.2.6}%
-\contentsline {chapter}{\numberline {3}Problem Definition and Threat Model}{6}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Threat Model}{6}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Proposed Testbed and Evaluation Methodology}{6}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Planned Schedule}{6}{section.3.3}%
-\contentsline {part}{II\hspace {1em}Appendices}{11}{part.2}%
+\contentsline {section}{\numberline {1.1}Context and Motivation}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Objective}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Research Questions}{4}{section.1.3}%
+\contentsline {chapter}{\numberline {2}State of the Art}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Software Protection Fundamentals}{5}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}The man-at-the-end threat model}{5}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Software Analysis Categories}{6}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Attacker's goals}{7}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Security of Offline-First Android Applications}{7}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Code obfuscation}{8}{subsection.2.2.1}%
+\contentsline {paragraph}{}{8}{subsection.2.2.1}%
+\contentsline {paragraph}{}{8}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Obfuscation Techniques}{9}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Indistinguishability Obfuscation}{9}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}R8}{10}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}Tamper-Proofing}{10}{subsection.2.2.5}%
+\contentsline {section}{\numberline {2.3}APK Signing and Local Integrity Verification}{11}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Local Data Confidentiality and Android Keystore}{11}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Empirical Evaluation of Client-Side Protections}{11}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Summary of the State of the Art}{11}{section.2.6}%
+\contentsline {chapter}{\numberline {3}Problem Definition and Threat Model}{12}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Threat Model}{12}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Proposed Testbed and Evaluation Methodology}{12}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Planned Schedule}{12}{section.3.3}%
+\contentsline {part}{II\hspace {1em}Appendices}{17}{part.2}%

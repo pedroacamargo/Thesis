@@ -51,14 +51,14 @@
 
 Study the following concepts:
 
-- [ ] Software protection.
-- [ ] White-box attacker models.
-- [ ] Code obfuscation.
-- [ ] Tamper-proofing.
-- [ ] Software watermarking.
-- [ ] Software encryption.
-- [ ] Static versus dynamic protection.
-- [ ] Fundamental limitations of client-side security.
+- [x] Software protection.
+- [x] White-box attacker models.
+- [x] Code obfuscation.
+- [x] Tamper-proofing.
+- [x] Software watermarking.
+- [x] Software encryption.
+- [x] Static versus dynamic protection.
+- [x] Fundamental limitations of client-side security.
 
 | Topic                    | What you need to establish                                         |
 | ------------------------ | ------------------------------------------------------------------ |
@@ -81,10 +81,10 @@ Review the two fundamental papers from your proposal:
 
 **Writing tasks:**
 
-- [ ] Write the introduction.
-- [ ] Write the context and motivation.
-- [ ] Write the problem definition.
-- [ ] Write the software protection fundamentals section.
+- [x] Write the introduction.
+- [x] Write the context and motivation.
+- [x] Write the problem definition.
+- [x] Write the software protection fundamentals section.
 
 **Deliverable:** `Introduction and first technical background section.`
 ### December 23rd - Android Architecture and Reverse Engineering

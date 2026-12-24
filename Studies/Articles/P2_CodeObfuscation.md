@@ -504,3 +504,635 @@ This is relevant to Java-based software because bytecode may preserve substantia
 
 ### 2.3. Dynamic Code Rewriting
 
+The defining characteristic of dynamic code rewriting is that the representation of **code visible during static inspection differs from the code executed at runtime**.
+
+#### 2.3.1. Packing and Encryption
+
+**Packing** represents executable code in a compressed, encoded or encrypted form that must be reconstructed before execution.
+
+**Polymorphism versus metamorphism**
+
+|Property|Polymorphism|Metamorphism|
+|---|---|---|
+|Main idea|Produce varying external code representations|Transform the executable code itself|
+|Typical emphasis|Different encoded representations or decoding components|Semantically equivalent rewritten instructions|
+|Observable functionality|Preserved|Preserved|
+
+#### 2.3.2. Dynamic Code Modification
+
+Dynamic code modification refers to changes to executable code during runtime.
+
+This creates challenges for analysis tools that assume executable code remains unchanged.
+
+The conceptual distinction is between the program's initial representation and the sequence of instructions actually executed.
+
+**Self-modifying code**
+Self-modifying code is executable code that changes its own instruction representation during operation.
+
+It can be difficult to model statically because the future instructions depend on runtime state.
+
+However, execution traces may reveal the behavior of the modified code.
+
+#### 2.3.3. Environmental Requirements
+
+An application may only be able to access or execute particular functionality when an external requirement is satisfied.
+
+This is described through the concept of an **activation environment**.
+
+From the perspective of program analysis, a missing external prerequisite can make behavior inaccessible within the analyzed environment.
+
+The paper's main point is that protection may become dependent on information or resources that are not contained within the distributed executable.
+
+The strength of such mechanisms depends on whether the analyst can obtain or reproduce the required environment.
+
+#### 2.3.4. Hardware-Assisted Code Obfuscation -> Android Keystore
+
+A software-only protection generally operates within an environment the analyst may control.
+
+Hardware-assisted protection can potentially introduce a trust boundary outside the ordinary application process.
+
+The paper discusses Intel SGX as an example of a hardware-based isolation mechanism, in the context of research available at the time.
+
+**Connection to dissertation**
+This is particularly useful when studying Android Keystore, Trusted Execution Environments and StrongBox.
+
+The important question is not simply whether hardware exists, but:
+
+**Which operations and information remain protected by the hardware boundary, and which remain accessible to the application process?**
+
+#### 2.3.5. Virtualization
+
+Software-protection virtualization converts program functionality into a representation interpreted by a virtual machine.
+
+This involves a different abstraction from ordinary native instruction execution.
+
+```
+Original functionality
+          ↓
+Virtual instruction representation
+          ↓
+Virtual machine interpreter
+          ↓
+Program behavior
+```
+
+An analyst may need to understand the virtual machine's semantics before understanding the functionality represented by its virtual instructions.
+
+The paper also discusses table-based and finite-state-machine-based interpretation.
+
+**Distinction from Android ART**
+Android's ordinary runtime architecture should not automatically be described as security-oriented virtualization obfuscation.
+
+Using a bytecode runtime and deliberately virtualizing program functionality to increase analysis difficulty are different concepts.
+
+**Domain flattening**
+The paper later introduces an important analysis challenge associated with virtualization: **domain flattening**.
+
+Information from different locations in the original program may appear at the same interpreter locations during static analysis.
+
+Consequently, a static analyzer may merge information that originally belonged to separate computational states, reducing precision.
+
+More sophisticated analysis may distinguish virtual instruction locations and recover some of the lost precision.
+
+#### 2.3.6. Anti-Debugging and Anti-Disassembly
+
+These categories aim to interfere with the tools used to analyze a program.
+
+| Technique        | Target                                               |
+| ---------------- | ---------------------------------------------------- |
+| Anti-debugging   | Runtime debugging and related observation mechanisms |
+| Anti-disassembly | Reconstruction of executable instructions            |
+
+The paper discusses the existence of mechanisms that interfere with assumptions made by debuggers and disassemblers.
+
+Their effectiveness depends on the tools used by the analyst and whether alternative analysis methods remain available.
+
+For your dissertation, understand these as categories of software resilience. They are outside your mandatory experimental scope.
+
+
+## 3. Code Analysis
+
+### 3.1. Pattern Matching
+
+Pattern matching is concerned with recognizing known structures.
+
+It does not necessarily attempt to understand program semantics.
+
+The paper identifies several forms:
+
+| Technique                       | Information examined                              |
+| ------------------------------- | ------------------------------------------------- |
+| Byte matching                   | Specific byte sequences                           |
+| String matching                 | Textual information                               |
+| Regular expressions             | Flexible syntactic patterns                       |
+| Instruction matching            | Sequences of instructions                         |
+| Statistical classification      | Statistical characteristics of the representation |
+| Machine learning classification | Learned patterns in program representations       |
+
+The authors classify machine learning approaches that essentially treat a program as a sequence of bytes as pattern matching.
+
+This is not equivalent to claiming that all machine learning or modern LLM-based analysis belongs to that category.
+
+**FLIRT**
+The paper discusses **Fast Library Identification and Recognition Technology (FLIRT)**, available in IDA.
+
+Its purpose is to recognize known library functions by comparing their representations against previously generated signatures.
+
+Conceptually:
+
+```
+Unknown compiled function
+            ↓
+Comparison with known signatures
+            ↓
+Recognized library function
+            ↓
+Additional semantic information for analyst
+```
+
+Instead of analyzing a known function from scratch, the reverse engineer can benefit from its recognized identity.
+
+**Differential pattern matching**
+Differential approaches compare multiple representations or artifacts.
+
+Examples include:
+- Comparing two control-flow graphs.
+- Comparing instruction traces.
+- Comparing different versions of a program.
+
+The paper classifies these approaches according to their initial analysis stage when they depend on static or dynamic analysis.
+
+**Fundamental limitation**
+Pattern matching depends on recognizable characteristics.
+
+A change in representation can invalidate a previously established pattern even when the underlying behavior remains unchanged.
+
+More sophisticated patterns can tolerate some differences, but this generally introduces additional complexity and computational cost.
+
+### 3.2. Static Analysis
+
+Static analysis attempts to reason about the possible behavior of a program without executing it.
+
+The most important concepts you need to understand are:
+- Soundness.
+- Precision.
+- Overapproximation.
+- Undecidability.
+- Abstract interpretation.
+- Control-flow reconstruction.
+- Analysis cost.
+
+#### 3.2.1. Soundness
+
+An analysis is considered **sound**, in the sense used by the paper for static analysis, when it accounts for every possible execution relevant to its analysis objective.
+
+Imagine an analysis that tries to identify every possible control-flow transition.
+
+If it misses a transition that can occur during execution, it is not sound with respect to that objective.
+
+A sound analysis may still include transitions that never actually occur.
+
+#### 3.2.2. Overapproximation
+
+Static analysis generally cannot determine every possible behavior of arbitrary programs precisely.
+
+It therefore often represents a larger set of behaviors than those that actually occur.
+
+Mathematically, if:
+
+- \(B\) is the set of actual behaviors.
+- \(S\) is the set of behaviors predicted by a sound static analysis.
+
+Then:
+
+$B \subseteq S$
+
+Every actual behavior is included, but additional impossible behaviors may also appear in the analysis result.
+
+For example:
+
+```
+Actual possible execution paths:
+
+A → B
+A → C
+
+
+Static analysis result:
+
+A → B
+A → C
+A → D
+A → E
+```
+
+The additional paths may be impossible during actual execution.
+
+This is known as **overapproximation**.
+
+**Consequence: false positives**
+
+An analyzer may report a potential problem on a path that cannot actually be executed.
+
+For example, a static vulnerability detector may identify a possible invalid memory access that can never occur because of conditions elsewhere in the program.
+
+**Precision**
+Precision refers to how closely the analysis result corresponds to the relevant actual behavior.
+
+A more precise static analysis generally includes fewer spurious possibilities.
+
+| Analysis               | Characteristics                                                    |
+| ---------------------- | ------------------------------------------------------------------ |
+| Sound but imprecise    | Includes actual behavior but potentially many impossible behaviors |
+| Sound and more precise | Includes actual behavior with fewer spurious possibilities         |
+| Unsound                | May omit actual possible behaviors                                 |
+
+Improving precision frequently requires additional computational resources.
+
+Practical analysis tools may compromise on soundness to remain useful and scalable.
+
+#### 3.2.3. Undecidability
+
+A fundamental limitation of general program analysis is that certain questions cannot be answered algorithmically for every possible program.
+
+For example, the halting problem establishes that no general algorithm can determine correctly for every arbitrary program and input whether execution eventually terminates.
+
+Consequently, a universally precise and terminating analyzer for arbitrary nontrivial program behavior is not generally achievable.
+
+This does not mean that analysis cannot succeed for particular programs or restricted classes of behavior.
+
+It means that general analysis involves unavoidable theoretical limitations.
+
+#### 3.2.4. Control-Flow Reconstruction
+
+The paper compares three approaches for disassembling executable code.
+
+**Linear Sweep Disassembly**
+
+Linear sweep proceeds through a binary representation sequentially and interprets bytes as instructions.
+
+```
+Byte sequence
+     ↓
+Instruction 1
+     ↓
+Instruction 2
+     ↓
+Instruction 3
+```
+
+Its limitation is that it does not sufficiently reason about which bytes represent executable code and which represent data or unreachable regions.
+
+The paper considers a pure linear sweep to be closer to pattern matching than full semantic static analysis.
+
+**Recursive Traversal Disassembly**
+Recursive traversal follows potential control transfers to identify reachable instructions.
+
+It therefore reasons more explicitly about program control flow.
+
+However, indirect branches can present difficulties because their destinations may depend on values computed during runtime.
+
+**Disassembly Through Abstract Interpretation**
+Abstract interpretation can reason systematically about possible values and program states to reconstruct potential control-flow destinations.
+
+It is generally more sophisticated than simple traversal but may require substantially more computational resources.
+
+**Comparison**
+
+| Approach                | Main advantage                           | Main limitation                                    |
+| ----------------------- | ---------------------------------------- | -------------------------------------------------- |
+| Linear sweep            | Fast and straightforward                 | May incorrectly interpret code and data            |
+| Recursive traversal     | Considers branch relationships           | May struggle with indirect control transfers       |
+| Abstract interpretation | Can reason about possible runtime states | Higher computational cost and possible imprecision |
+
+#### 3.2.5. Abstract Interpretation
+
+This is an important concept for advanced reverse engineering and program analysis.
+
+Abstract interpretation replaces the potentially enormous set of concrete program states with a simpler mathematical representation.
+
+Instead of tracking every exact possible value, the analyzer may track a property describing a group of possible values.
+
+For example:
+
+```
+Concrete possible values:
+
+x = 2
+x = 4
+x = 6
+x = 8
+
+Abstract representation:
+
+x is even
+```
+
+Alternatively:
+
+```
+Concrete possible values:
+
+x = 2, 4, 6, 8
+
+Interval abstraction:
+
+2 ≤ x ≤ 8
+```
+
+The interval abstraction is less precise because it also includes values that might not actually be possible.
+
+However, it is easier to manipulate computationally.
+
+**Abstract domain**
+An abstract domain determines how information is represented by the analyzer.
+
+Examples include:
+
+| Abstract domain      | Information tracked                 |
+| -------------------- | ----------------------------------- |
+| Intervals            | Minimum and maximum possible values |
+| Signs                | Positive, negative or zero          |
+| Parity               | Even or odd                         |
+| Constant propagation | Whether a value is a known constant |
+
+These examples are explanatory background for understanding the paper's discussion.
+
+**Relationship to obfuscation**
+From a conceptual perspective, the paper argues that obfuscation can reduce the precision of a particular static analysis.
+
+An analysis that works effectively on one representation may lose precision when applied to a different representation of the same computation.
+
+A more sophisticated or specifically adapted analysis may recover that precision, but doing so may increase development or computational costs.
+
+#### 3.2.6. Analysis Platforms
+
+The paper identifies several research platforms for binary analysis.
+
+|Platform|General purpose|
+|---|---|
+|CodeSurfer/x86|Static analysis of x86 executable code|
+|Jakstab|Binary analysis and control-flow reconstruction|
+|BAP|Binary analysis using program abstractions and intermediate representations|
+
+A particularly important concept is the **Intermediate Representation (IR)**.
+
+Instead of implementing every analysis directly against the instructions of a specific processor architecture, tools may translate those instructions into a simpler representation.
+
+```
+Machine instructions
+         ↓
+Intermediate Representation
+         ↓
+Program analysis
+```
+
+This can simplify the implementation of analyses across different instruction sets and abstractions.
+
+**Main static analysis conclusion**
+
+The authors observe that:
+
+- Obfuscation can reduce analysis precision.
+- Analysis tools depend on assumptions about executable structure.
+- Some obfuscations invalidate those assumptions.
+- Targeted analyzers can often recover information lost through a known transformation.
+- Developing such analyzers may require considerable manual effort.
+
+Consequently, obfuscation resistance is partly a function of the capabilities and resources of the analyzer.
+
+
+
+
+### 3.3. Dynamic Analysis
+
+Dynamic analysis observes actual program execution.
+
+It may collect information directly during runtime or analyze previously recorded execution traces.
+#### 3.3.1. Execution Traces
+
+An execution trace is a record of events occurring during a program execution.
+
+Depending on the analysis objective, it can contain information about:
+
+- Executed instructions.
+- Function invocations.
+- Memory accesses.
+- Runtime values.
+- System calls.
+- Data propagation.
+- Control-flow transitions.
+
+Unlike static analysis, a trace provides information about an actual execution rather than only reasoning about potential behavior.
+
+#### 3.3.2. Underapproximation
+
+Dynamic analysis generally observes only a subset of all possible program executions.
+
+If:
+- \(B\) is the set of actual possible behaviors.
+- \(D\) is the set of behaviors observed dynamically.
+
+Then, assuming ordinary executions and faithful observations:
+
+$D \subseteq B$
+
+Dynamic analysis may not discover every possible behavior because the required inputs or execution conditions have not been explored.
+
+This is called **underapproximation**.
+
+**Static versus dynamic analysis**
+
+```
+Static analysis:
+Potentially includes more behavior than really exists.
+
+Dynamic analysis:
+Observes less behavior than potentially exists.
+```
+
+More formally, under the relevant soundness assumptions:
+
+$D \subseteq B \subseteq S$
+
+|Property|Static analysis|Dynamic analysis|
+|---|---|---|
+|Examines|Potential executions|Observed executions|
+|Typical approximation|Overapproximation|Underapproximation|
+|Main challenge|Precision|Coverage|
+|Common limitation|False positives|Missed behavior|
+|Resource trade-off|Precision versus cost|Coverage versus cost|
+
+This is one of the most important comparisons in the entire paper.
+
+The paper also notes that some dynamic techniques deliberately manipulate execution state, in which case observed behavior may not correspond to a normal feasible execution.
+
+#### 3.3.3. Black-box, Gray-box and White-box Testing
+
+Dynamic analysis must determine which inputs or execution conditions to explore.
+
+The paper classifies testing approaches according to their knowledge of the target program.
+
+| Category  | Available knowledge                                   |
+| --------- | ----------------------------------------------------- |
+| Black-box | Little or no knowledge of the internal implementation |
+| Gray-box  | Partial internal knowledge or execution feedback      |
+| White-box | Program structure and implementation information      |
+
+**Black-box testing**: The analyzer interacts with the application through its available inputs and observes outputs.
+
+**Gray-box testing**: The analyzer has some knowledge or feedback about internal behavior. Coverage information is a common example.
+
+**White-box testing**: The analyzer can reason about the internal program structure to guide the selection of inputs and execution paths.
+
+**Dissertation:** you are the original developer of the experimental software. Even if you restrict yourself to the distributed APK during a particular attempt, you still possess prior implementation knowledge. That must be disclosed separately in your methodology.
+#### 3.3.4. Fuzzing
+
+Fuzzing involves automatically generating or modifying inputs to explore program behavior.
+
+The objective is frequently to discover previously unobserved behavior or faults.
+
+The paper discusses both random input generation and more sophisticated techniques.
+
+**Coverage-guided fuzzing**
+Coverage-guided fuzzing uses information about executed program regions to guide the generation of further inputs.
+
+```
+Generate input
+      ↓
+Execute program
+      ↓
+Observe coverage
+      ↓
+Select further inputs
+```
+
+The paper mentions *AFL* as an example.
+
+The limitation is that automatically exploring all interesting behavior can remain difficult, particularly for complex input requirements.
+#### 3.3.5. Symbolic Execution
+
+Symbolic execution is an important technique for reasoning about execution paths.
+
+Instead of representing an input only through a concrete value, the analyzer represents it using a symbolic variable.
+
+Consider a simple educational example:
+
+```
+if (x > 10) {
+    return 1;
+} else {
+    return 0;
+}
+```
+
+A traditional execution might use:
+
+```
+x = 5
+```
+
+Only one branch executes.
+
+Symbolic execution represents `x` symbolically and reasons about the conditions associated with each branch.
+
+```
+Path A:
+x > 10
+Result: 1
+
+Path B:
+x ≤ 10
+Result: 0
+```
+
+These conditions are known as **path constraints**.
+
+**Constraint solver**
+A constraint solver attempts to determine whether a collection of logical or mathematical constraints can be satisfied.
+
+In the example above, both paths have satisfying inputs.
+
+**Path explosion**
+
+Real programs can contain large numbers of branches and loops.
+
+With \(n\) independent binary decisions, the theoretical number of combinations may grow as:
+
+$2^n$
+
+This rapid growth is commonly known as the path explosion problem.
+
+| Number of independent decisions | Potential combinations |
+| ------------------------------: | ---------------------: |
+|                               5 |                     32 |
+|                              10 |                  1,024 |
+|                              20 |              1,048,576 |
+|                              30 |          1,073,741,824 |
+
+Not all combinations are necessarily feasible, but the example illustrates why exhaustive exploration can become impractical.
+
+Loops can introduce an unbounded number of potential execution paths.
+
+**Limitations of symbolic execution**
+
+The paper identifies several problems:
+
+- Large numbers of execution paths.
+- Difficult mathematical constraints.
+- Limitations of constraint solvers.
+- Unsupported program operations.
+- Resource consumption.
+- Incomplete exploration within finite time.
+
+Symbolic execution is therefore powerful, but not a universal solution for program analysis.
+
+#### 3.3.6. Concolic Execution
+
+**Concolic execution** combines concrete and symbolic execution.
+
+The term comes from:
+
+```
+CONCrete + symbOLIC
+```
+
+The analysis runs a program with concrete values while tracking symbolic constraints associated with its execution.
+
+This information can help explore additional behavior.
+
+The paper discusses concolic execution in the context of automated test generation and execution-path exploration.
+
+Its limitations include path explosion and the ability of the constraint solver to reason about relevant operations.
+
+#### 3.3.7. Taint Analysis
+
+Taint analysis tracks how selected information propagates through a program.
+
+A particular value is labeled as tainted, and the analyzer observes or reasons about the operations influenced by that value.
+
+For example, in a benign input-validation analysis:
+
+```
+External input
+      ↓
+Marked as tainted
+      ↓
+Program operations
+      ↓
+Output or sensitive operation
+```
+
+This helps identify dependencies between inputs, computations and outputs.
+
+Taint analysis can be performed statically or dynamically.
+
+Dynamic taint analysis operates over observed executions and therefore inherits their coverage limitations.
+
+**Data-flow analysis**
+
+Data-flow analysis investigates how values are defined, modified and used across a program.
+
+Taint analysis is a specialized form of information-flow reasoning.
+
+Both are important foundations for understanding more sophisticated program-analysis research.

@@ -2,21 +2,74 @@
 
 \newacronym{mate}{MATE}{Man at The End}
 
-An attacker who controls the device on which an application runs can inspect its code, modify the application, and observe its execution. This threat model, commonly known as \gls{mate}, is particularly relevant to offline-first Android applications, which must make some licensing decisions and process sensitive data locally without continuous access to a trusted server. For developers, the practical question is how much additional effort client-side protections impose on an attacker and what those protections cost in implementation time, APK size, and runtime performance, since complete prevention of attacks is impossible in the current \gls{soa}. This dissertation examines that trade-off using an Android testbed based on \emph{Kouci}, an offline-first water polo analytics application. It evaluates client-side protections against two objectives: activating a paid feature without a valid licence and recovering a complete scouting dataset in plaintext.
+Offline-first Android applications continue to provide core functionality when a network connection is unavailable, this design places some security-sensitive work on the device. An application may have to decide whether a user can access a paid feature and process locally stored records without contacting a trusted server at the time of use, the software must therefore perform these operations in an environment that the person examining it may control.
 
-This chapter introduces the context and motivation for the dissertation, outlines its objectives and research questions.
+This dissertation examines the relationship between the effort required to achieve a specific attack objective and the cost of integrating a client-side protection. It uses an Android testbed based on Kouci, an offline-first water polo analytics application, and studies two properties of its local workflows. The first is licence enforcement for a paid feature, the second is the confidentiality of a complete scouting dataset. The evaluation compares a baseline with individual variants using R8, a local signing-certificate check, and encryption with an Android Keystore key. Each variant is assessed against the objective relevant to the protection it provides.
 
-\enumerate{
-\item What trade-offs arise between attacker effort and defender cost when applying client-side protections to offline-first Android applications?
-\item In an offline-first Android application, how does the observed effort required to achieve a defined attacker objective vary between baseline and protected builds, and what costs do those protections impose on the developer?
-\item What learning and integration effort does each protection require, and how does each protected build differ from the baseline in APK size, application startup time, and data-access latency?
-\item Under the defined man-at-the-end threat model, how does the observed effort required to activate a paid feature without a valid licence differ between the baseline build, a build with R8 obfuscation, and a build with local APK signing-certificate verification?
-\item How does the observed effort required to obtain the complete synthetic scouting dataset in plaintext differ between a build that stores it in plaintext and one that uses Android Keystore-backed encryption, when data at rest and data in use are assessed separately?
-}
+
+% \enumerate{
+% \item What trade-offs arise between attacker effort and defender cost when applying client-side protections to offline-first Android applications?
+% \item In an offline-first Android application, how does the observed effort required to achieve a defined attacker objective vary between baseline and protected builds, and what costs do those protections impose on the developer?
+% \item What learning and integration effort does each protection require, and how does each protected build differ from the baseline in APK size, application startup time, and data-access latency?
+% \item Under the defined man-at-the-end threat model, how does the observed effort required to activate a paid feature without a valid licence differ between the baseline build, a build with R8 obfuscation, and a build with local APK signing-certificate verification?
+% \item How does the observed effort required to obtain the complete synthetic scouting dataset in plaintext differ between a build that stores it in plaintext and one that uses Android Keystore-backed encryption, when data at rest and data in use are assessed separately?
+% }
 
 \section{Context and Motivation}
-The context of this dissertation is the development of offline-first Android applications. These applications must execute business
 
-\section{Objectives}
+Kouci supports coaches and teams in recording and analysing water polo matches and observations about opponents. Its offline-first design allows coaches to continue using core workflows when a connection is unavailable, if the licence is valid and the data is stored locally. In the workflows considered here, the application makes a local decision about access to a paid feature and processes locally stored scouting records to produce match reports, player statistics, and other derived data. During the entire lifecycle of the application, the permissions granted to the user by the license and the confidentiality of the underlying records must be preserved, or at least the effort required to violate them must be sufficiently high to deter an attacker.
 
-The main objective of this dissertation is to conduct an empirical study of the trade-offs between the attack effort and the defender cost of client-side protections in an offline-first Android application. The study aims to evaluate the effectiveness of various client-side protections and their impact on the overall security and performance of the application.
+These objectives concern different assets and call for different protections. The licence decision depends on application code and state. Code obfuscation can make relevant logic harder to recognise, while a signing-certificate check can detect a change in the signing identity of the installed package. The confidentiality of stored records depends on their representation on the device and on how the application obtains access to them. Encryption with an Android Keystore key protects the persistent representation under its key-use policy. During authorised processing, confidentiality also depends on the environment in which the decrypted records are handled \cite{P001,P002,androidSigningCertificate,androidKeystore}.
+
+For a developer, the choice of protection involves both the obstacles it introduces and the costs of adopting it. A protection can change the time required to understand an application, the capabilities needed to reach an objective, or both. It can also affect development effort, release size and the latency experienced by users. These effects depend on the target, the build configuration and the evaluator's capabilities. An empirical comparison that states these conditions can show where a protection changes the work required in a concrete application \cite{P005}.
+
+Concerns about \textbf{software piracy in the sports software market} helped motivate this dissertation. My primary commercial goal for Kouci is to sell it to coaches and teams, which gives me a practical reason to understand how to protect its paid functionality against unauthorised use. Through this work, I want to develop a broader understanding of anti-piracy measures and their limitations so I can make informed protection decisions for Kouci and for future software I develop.
+
+
+\section{Objective}
+
+The main objective of this dissertation is to evaluate how selected
+client-side protections affect the effort required to compromise
+licence enforcement and local data confidentiality in an offline-first
+Android application, and to measure the costs of adopting those
+protections. Using Kouci as the case study, the licence evaluation
+will inform decisions about protecting paid functionality against
+unauthorised use in a commercial release. The data evaluation will
+examine how the application can protect scouting records that it
+needs to process locally.
+
+The specific objectives are to:
+
+\begin{enumerate}
+    \item Define the threat model and fix the evaluation protocol
+    after a separate pilot. Specify the evaluator's capabilities,
+    the evidence required for success, and the active-time budget
+    for each attempt.
+
+    \item Compare the baseline with two individual protection
+    variants, one using R8 and one checking the APK signing
+    certificate locally. Measure the observed effort required to
+    use a paid feature without a valid licence.
+
+    \item Compare plaintext storage with encryption using an
+    Android Keystore key. Assess the observed effort required
+    to recover the complete dataset in plaintext, considering
+    data at rest and data during application processing as
+    separate cases.
+
+    \item Measure the learning and integration effort, APK size,
+    start-up time, and data-access latency associated with each
+    protection. Interpret these costs alongside the observed
+    effort, including attempts that reach the time budget
+    without success.
+\end{enumerate}
+
+\section{Research Questions}
+
+The main research question is \emph{How do client-side protections affect observed attack effort and defender cost in an offline-first Android application?} The study addresses this question through three specific research questions.
+
+\begin{enumerate}
+    \item \emph{How does the observed effort required to use a paid feature without a valid licence differ between the baseline, the R8 variant and the variant that checks its signing certificate locally?}
+    \item \emph{How does the observed effort required to recover a complete synthetic scouting dataset in plaintext differ between the plaintext baseline and the Android Keystore variant, for data at rest and during application processing?}
+    \item \emph{What learning and integration effort does each protection require, and how does each variant affect APK size, application start-up time and data-access latency?}
+\end{enumerate}
