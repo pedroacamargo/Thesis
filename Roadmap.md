@@ -89,29 +89,29 @@ Review the two fundamental papers from your proposal:
 **Deliverable:** `Introduction and first technical background section.`
 ### December 23rd - Android Architecture and Reverse Engineering
 
-- [ ] Understand the APK structure.
-- [ ] Understand AndroidManifest.xml.
-- [ ] Understand DEX bytecode.
-- [ ] Understand Smali.
-- [ ] Understand ART and its relationship with Dalvik.
-- [ ] Understand Java/Kotlin compilation.
-- [ ] Understand JNI and native libraries at a conceptual level.
-- [ ] Understand Android application sandboxing.
-- [ ] Understand Android application signing.
-- [ ] Understand static versus dynamic Android analysis.
+- [x] Understand the APK structure.
+- [x] Understand AndroidManifest.xml.
+- [x] Understand DEX bytecode.
+- [x] Understand Smali.
+- [x] Understand ART and its relationship with Dalvik.
+- [x] Understand Java/Kotlin compilation.
+- [x] Understand JNI and native libraries at a conceptual level.
+- [x] Understand Android application sandboxing.
+- [x] Understand Android application signing.
+- [x] Understand static versus dynamic Android analysis.
 
 **Practical work:**
 
-- [ ] Extract an APK from your own Kouci build.
+- [x] Extract an APK from your own Kouci build.
 - [ ] Inspect its internal structure.
 - [ ] Identify DEX files, resources, native libraries and JavaScript assets.
 - [ ] Document your observations.
 
 **Writing tasks:**
 
-- [ ] Write the Android architecture section.
-- [ ] Write the reverse-engineering fundamentals section.
-- [ ] Describe the relevant analysis tools and techniques.
+- [x] Write the Android architecture section.
+- [x] Write the reverse-engineering fundamentals section.
+- [x] Describe the relevant analysis tools and techniques.
 
 **Deliverable:** `Android and RE technical background.`
 

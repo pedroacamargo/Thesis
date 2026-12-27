@@ -2,5 +2,7 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \contentsline {table}{\numberline {1}{\ignorespaces Code analysis categories by analyst objective}}{7}{table.caption.9}%
+\contentsline {table}{\numberline {2}{\ignorespaces DEX encoding of the instructions in Listing~\ref {lst:smali-example}}}{12}{table.caption.11}%
+\contentsline {table}{\numberline {3}{\ignorespaces Representative structure of an Android application package \cite {P004}}}{14}{table.caption.12}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {2}{\ignorespaces Activities Plan}}{12}{table.caption.10}%
+\contentsline {table}{\numberline {4}{\ignorespaces Activities Plan}}{16}{table.caption.14}%

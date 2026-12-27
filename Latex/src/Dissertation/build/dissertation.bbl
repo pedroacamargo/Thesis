@@ -1,24 +1,60 @@
-\begin{thebibliography}{21}
+\begin{thebibliography}{27}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
   \providecommand{\doi}[1]{doi: #1}\else
   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 
-\bibitem[{Android Developers}({\natexlab{a}})]{androidKeystore}
+\bibitem[{Android Developers}({\natexlab{a}})]{androidApkAnalyzer}
 {Android Developers}.
-\newblock {Android} {Keystore} system, {\natexlab{a}}.
+\newblock Analyze your build with the {APK Analyzer}.
+\newblock \url{https://developer.android.com/studio/debug/apk-analyzer}, {\natexlab{a}}.
+\newblock Accessed 25 December 2026.
+
+\bibitem[{Android Developers}({\natexlab{b}})]{androidAppSigning}
+{Android Developers}.
+\newblock Sign your app.
+\newblock \url{https://developer.android.com/studio/publish/app-signing}, {\natexlab{b}}.
+\newblock Accessed 25 December 2026.
+
+\bibitem[{Android Developers}({\natexlab{c}})]{androidApplicationFundamentals}
+{Android Developers}.
+\newblock Application fundamentals.
+\newblock \url{https://developer.android.com/guide/components/fundamentals}, {\natexlab{c}}.
+\newblock Accessed 25 December 2026.
+
+\bibitem[{Android Developers}({\natexlab{d}})]{androidKeystore}
+{Android Developers}.
+\newblock {Android} {Keystore} system, {\natexlab{d}}.
 \newblock URL \url{https://developer.android.com/privacy-and-security/keystore}.
 
-\bibitem[{Android Developers}({\natexlab{b}})]{androidR8}
+\bibitem[{Android Developers}({\natexlab{e}})]{androidR8}
 {Android Developers}.
-\newblock Enable app optimization with {R8}, {\natexlab{b}}.
+\newblock Enable app optimization with {R8}, {\natexlab{e}}.
 \newblock URL \url{https://developer.android.com/topic/performance/app-optimization/enable-app-optimization}.
 
-\bibitem[{Android Developers}({\natexlab{c}})]{androidSigningCertificate}
+\bibitem[{Android Developers}({\natexlab{f}})]{androidSigningCertificate}
 {Android Developers}.
-\newblock {PackageManager}: {hasSigningCertificate}, {\natexlab{c}}.
+\newblock {PackageManager}: {hasSigningCertificate}, {\natexlab{f}}.
 \newblock URL \url{https://developer.android.com/reference/android/content/pm/PackageManager}.
+
+\bibitem[{Android Developers}(2024)]{androidDevelopers2024PlatformArchitecture}
+{Android Developers}.
+\newblock Platform architecture.
+\newblock \url{https://developer.android.com/guide/platform}, May 2024.
+\newblock Accessed 25 December 2026.
+
+\bibitem[{Android Developers}(2026)]{androidDevelopers2026Abis}
+{Android Developers}.
+\newblock Android {ABIs}.
+\newblock \url{https://developer.android.com/ndk/guides/abis}, December 2026.
+\newblock Accessed 25 December 2026.
+
+\bibitem[{Android Open Source Project}()]{androidArtConfiguration}
+{Android Open Source Project}.
+\newblock Configure {ART}.
+\newblock \url{https://source.android.com/docs/core/runtime/configure}.
+\newblock Accessed 25 December 2026.
 
 \bibitem[Barak et~al.(2001)Barak, Goldreich, Impagliazzo, Rudich, Sahai, Vadhan, and Yang]{B002}
 Boaz Barak, Oded Goldreich, Russell Impagliazzo, Steven Rudich, Amit Sahai, Salil~P. Vadhan, and Ke~Yang.

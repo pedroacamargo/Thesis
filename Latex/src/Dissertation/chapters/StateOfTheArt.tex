@@ -1,6 +1,13 @@
 \newacronym{sp}{SP}{Software Protection}
 \newacronym{re}{RE}{Reverse Engineering}
 \newacronym{io}{iO}{Indistinguishability Obfuscation}
+\newacronym{hal}{HAL}{Hardware Abstraction Layer}
+\newacronym{art}{ART}{Android Runtime}
+\newacronym{apk}{APK}{Android Package}
+\newacronym{dex}{DEX}{Dalvik Executable}
+\newacronym{abi}{ABI}{Application Binary Interface}
+\newacronym{jit}{JIT}{Just-In-Time}
+\newacronym{aot}{AOT}{Ahead-Of-Time}
 
 \chapter{State of the Art}
 
@@ -206,32 +213,209 @@ detecting or preventing tampering.
     verification and decryption are protected.
 \end{description}
 
-In this dissertation, the tamper-proofing variant checks the signing
-certificate of the installed Android package against the expected
-signing identity. Android verifies the package signature, while the
-application-level check enforces a policy about which signer is
-acceptable \cite{androidSigningCertificate}. The check is intended
-to detect a package re-signed with an unexpected key. Its contribution
-to protecting Kouci's offline licence workflow depends on whether the
-check and its response execute as intended under the stated threat
-model.
+% In this dissertation, the tamper-proofing variant checks the signing
+% certificate of the installed Android package against the expected
+% signing identity. Android verifies the package signature, while the
+% application-level check enforces a policy about which signer is
+% acceptable \cite{androidSigningCertificate}. The check is intended
+% to detect a package re-signed with an unexpected key. Its contribution
+% to protecting Kouci's offline licence workflow depends on whether the
+% check and its response execute as intended under the stated threat
+% model.
+
+\section{Android Overview}
+
+\subsection{Android Architecture}
+
+Figure~\ref{fig:android-platform-architecture} shows the main layers of the Android software stack. Android is a Linux-based software platform, the \emph{Linux kernel} manages processes, memory, device drivers and access control. The \gls{hal} exposes standard interfaces to device-specific hardware implementations. Above these layers, native libraries and the \gls{art} support the application framework, which provides APIs for resources, permissions, component lifecycles and system services. Applications use these APIs to interact with the platform \cite{androidDevelopers2024PlatformArchitecture}.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.50\linewidth,height=0.72\textheight,keepaspectratio]{images/android-stack_2x.png}
+    \caption[Android platform architecture]{The Android software stack. Reproduced from Android Developers~\cite{androidDevelopers2024PlatformArchitecture}.}
+    \label{fig:android-platform-architecture}
+\end{figure}
+
+Android contains several \emph{Core Runtime Libraries} that provide the Java programming language APIs. Some of the leading Android libraries open to developers include the \emph{android.app} for access to application model, \emph{android.database} for content providers data access, \emph{android.opengl} for graphics rendering, \emph{android.os} for operating system services like inter-process communication, \emph{android.view} for user interface components, \emph{android.widget} for UI elements and \emph{android.webkit} for web browsing capabilities.
 
 
-\section{APK Signing and Local Integrity Verification}
 
-Explain Android’s platform-level APK signature verification and the purpose of an app checking its own signing certificate against an expected identity. Review what assurance a local check is intended to provide and the assumptions that limit it.
 
-\section{Local Data Confidentiality and Android Keystore}
+From Android version 5.0 onwards, each app runs its process with its instance of the \gls{art}. The \gls{art} converts the application’s \gls{dex} bytecode into native code at install time. \gls{art} runs multiple virtual machines each with a \gls{dex} file executing on it.
+\emph{Ahead-Of-Time}, \emph{Just-In-Time} compilation, \emph{Optimized
+garbage collection}, compact machine code generation and
+better debugging support are some of the features that \gls{art} provides. \cite{P004}
 
-Distinguish data at rest, data in use, and key material. Explain the role of non-exportable keys, key-use authorisation, and the reported security level of the key. Use these distinctions to motivate measuring protection of stored data separately from exposure during normal processing.
+In a typical Android build, the Java and Kotlin compilers produce JVM
+bytecode, which the Android build tools convert to \gls{dex} bytecode.
+The \gls{art} executes this bytecode and provides services such as
+garbage collection. \gls{art} can interpret \gls{dex} instructions directly or
+compile them to native machine code, \gls{jit} compilation
+takes place while the application is running, it can speed up methods
+that are called repeatedly during a session. \gls{aot}
+compilation takes place before the compiled code is needed, for example
+during background optimisation.
+\cite{androidDevelopers2024PlatformArchitecture,androidArtConfiguration}.
 
-\section{Empirical Evaluation of Client-Side Protections}
+Listing~\ref{lst:smali-example} shows a Smali method that loads the
+integer \texttt{1} into register \texttt{v0} and returns it.
+Table~\ref{tab:dex-encoding} shows how the two instructions are encoded
+in DEX. The offsets are measured in bytes from the start of the method's
+instruction sequence.
 
-Compare how prior studies measure protection effectiveness and cost. Extract the baseline, evaluation objective, evaluator knowledge, time or effort measures, stopping criteria, and implementation or performance overhead. Use OWASP MASVS and MASTG as references for security controls and testing terminology.
+\begin{lstlisting}[
+    style=thesiscode,
+    caption={Smali representation of a method that returns the integer 1},
+    label={lst:smali-example}
+]
+.method public static example()I
+    .registers 1
 
-\section{Summary of the State of the Art}
+    const/4 v0, 0x1
+    return  v0
+.end method
+\end{lstlisting}
 
-Bring the literature together. Identify which findings apply to your offline-first case, which depend on different assumptions, and which measurements your Kouci-based evaluation will contribute. Scope any claim about a research gap to the literature you actually reviewed.
+\begin{table}[htbp]
+    \centering
+    \caption{DEX encoding of the instructions in
+             Listing~\ref{lst:smali-example}}
+    \label{tab:dex-encoding}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Byte offset} & \textbf{Bytes in file order}
+                             & \textbf{Smali instruction} \\
+        \midrule
+        \texttt{0x0000} & \texttt{12 10} & \texttt{const/4 v0, 0x1} \\
+        \texttt{0x0002} & \texttt{0F 00} & \texttt{return v0} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+An APK can also contain native machine code in shared libraries.
+The Java Native Interface (JNI) enables managed code and native code
+to call each other \cite{androidDevelopers2024PlatformArchitecture}.
+
+\emph{Android sandboxing} isolates applications from one another and limits
+their access to system resources. By default, Android assigns each
+application a distinct Linux user identifier (UID). The kernel uses
+this identity, together with file permissions and Security-Enhanced
+Linux (SELinux) policies, to enforce access restrictions. These
+restrictions apply to both managed and native code. In Kouci, the
+sandbox prevents ordinary applications from directly reading the SQLite
+database in its private storage. This isolation provides the baseline
+for evaluating additional protections under a threat model in which
+the attacker has greater control over the device
+\cite{androidApplicationSandbox}.
+
+
+\subsection{Android Application Packaging}
+
+An \gls{apk} is a \textbf{ZIP-based} archive containing the compiled manifest, application code and resources, it is the file that is installed on the device and run by the user. Managed code is stored in one or more Dalvik Executable (DEX) files, typically named \texttt{classes.dex}, \texttt{classes2.dex} and so on. The package can also contain compiled resources, application assets and shared native libraries.
+
+An \gls{abi} defines how compiled code
+interoperates on a target platform. It specifies conventions such as
+how functions pass arguments and return values, how data types are
+represented and aligned in memory, and which binary format shared
+libraries use. For example, a library under
+\texttt{lib/arm64-v8a/} targets the 64-bit Arm \gls{abi}. When an APK
+contains multiple variants of a native library, Android selects one
+that matches a supported \gls{abi} on the device. \cite{androidDevelopers2026Abis}
+
+Native libraries are grouped by \gls{abi}, which defines the binary conventions for the target platform. An SQLite database created during use belongs to the application's runtime storage, although an initial database can be packaged as an asset \cite{androidApplicationFundamentals,androidApkAnalyzer}.
+
+Table~\ref{tab:apk-structure} summarises the entries commonly found
+in an APK. The exact contents depend on the build configuration.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Representative structure of an Android application package \cite{P004}}
+    \label{tab:apk-structure}
+    \begin{tabularx}{\linewidth}{@{}lX@{}}
+        \toprule
+        \textbf{Path in the APK} & \textbf{Description} \\
+        \midrule
+        \texttt{AndroidManifest.xml} & Compiled application manifest. \\
+        \texttt{classes.dex}         & \gls{dex} bytecode. Additional files may
+                                       appear as \texttt{classes2.dex},
+                                       \texttt{classes3.dex}, and so on. \\
+        \texttt{res/}                & Packaged application resources. \\
+        \texttt{resources.arsc}      & Compiled resource table. \\
+        \texttt{Assets/}             & Files accessed by the application
+                                       using their asset paths. \\
+        \texttt{lib/<ABI>/}          & Native shared libraries for a given
+                                       application binary interface (ABI). \\
+        \texttt{META-INF/CERT.RSA}    & It is the certificate of the app \\
+        \texttt{META-INF/CERT.SF}     & Signature file containing the SHA-1 digests of the files in the APK when APK Signature Scheme v1 is used. \\
+        \texttt{META-INF/MANIFEST.MF} & Manifest file containing the SHA-1 digests of the files in the APK when APK Signature Scheme v1 is used. \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+The Android framework recognises four types of application components: \emph{activities}, \emph{services}, \emph{broadcast receivers} and \emph{content providers}, which can be placed inside \emph{AndroidManifest.xml}. An \emph{activity} typically provides a point of interaction with the user, a \emph{service} performs work without a user interface, a \emph{broadcast receiver} handles events, and a \emph{content provider} exposes data through a URI-based interface. The application manifest (\texttt{AndroidManifest.xml}) declares application components, requested permissions and configuration such as whether a declared component can be accessed by other applications. The manifest therefore provides an overview of the entry points and access requirements of the packaged application \cite{androidApplicationFundamentals}.
+
+\subsection{Android Application Signing}
+
+Android requires APKs to be digitally signed before installation.
+The signer uses a private key to generate a signature, and the APK
+carries a signing certificate containing the corresponding public key. During installation, Android verifies the signature and checks the
+integrity of the data covered by the signature scheme. During an
+update, it also checks continuity with the signing identity of the
+installed application. This allows successive versions of a package
+to be associated with the same signer and, on supported Android
+versions, permits an authorised signing key rotation
+\cite{androidAppSigning}.
+
+The APK signature schemes differ in coverage and storage. The \textbf{v1}
+scheme uses JAR signing and stores signature-related files under
+\texttt{META-INF/} (Table \ref{tab:apk-structure}). The \textbf{v2} and \textbf{v3} schemes store their signatures in
+an \emph{APK Signing Block} and cover the APK contents and ZIP metadata
+outside that block. The v3 scheme also supports a signing lineage
+that records authorised key rotation. The \textbf{v4} scheme supplements a
+v2 or v3 signature with verification data stored in a separate
+\texttt{.apk.idsig} file to support incremental installation. An example of the APK validation process in scheme v4 is shown in Figure~\ref{fig:apk-validation-process-v4} \cite{androidAppSigning}.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\linewidth,height=0.72\textheight,keepaspectratio]{images/apk-validation-process-v4.png}
+    \caption[APK validation process in scheme v4]{The APK validation process in APK Signature Scheme v4. Reproduced from Android Developers~\cite{androidAppSigning}.}
+    \label{fig:apk-validation-process-v4}
+\end{figure}
+
+\section{Android Analysis Tools}
+\label{sec:android-analysis-tools}
+
+The analysis of an Android application requires tools suited to the
+different forms of code and data it contains.
+
+\subsection{Static Analysis}
+
+\subsection{Dynamic Analysis}
+
+% In the Kouci testbed, platform-level signature verification
+% establishes the integrity and signing identity of the installed
+% package. Access to paid functionality is governed by a separate
+% licence decision made by the application. For each experimental
+% build, the evaluation records the signing certificate fingerprint
+% and the signature schemes used. If a build verifies its signing
+% certificate at runtime, that check is documented as part of the
+% application's integrity protection.
+
+% \section{APK Signing and Local Integrity Verification}
+
+% Explain Android’s platform-level APK signature verification and the purpose of an app checking its own signing certificate against an expected identity. Review what assurance a local check is intended to provide and the assumptions that limit it.
+
+% \section{Local Data Confidentiality and Android Keystore}
+
+% Distinguish data at rest, data in use, and key material. Explain the role of non-exportable keys, key-use authorisation, and the reported security level of the key. Use these distinctions to motivate measuring protection of stored data separately from exposure during normal processing.
+
+% \section{Empirical Evaluation of Client-Side Protections}
+
+% Compare how prior studies measure protection effectiveness and cost. Extract the baseline, evaluation objective, evaluator knowledge, time or effort measures, stopping criteria, and implementation or performance overhead. Use OWASP MASVS and MASTG as references for security controls and testing terminology.
+
+% \section{Summary of the State of the Art}
+
+% Bring the literature together. Identify which findings apply to your offline-first case, which depend on different assumptions, and which measurements your Kouci-based evaluation will contribute. Scope any claim about a research gap to the literature you actually reviewed.
 
 
 % \section{Citations}

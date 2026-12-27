@@ -110,6 +110,202 @@ parent={},%
 %
 }%
 
+\glsdefs@newdocentry{hal}%
+{%
+name={\acronymfont {\glsentryshort {hal}}},%
+sort={HAL},%
+type={acronym},%
+first={HAL},%
+firstplural={HALs},%
+text={HAL},%
+plural={HALs},%
+description={Hardware Abstraction Layer},%
+descriptionplural={Hardware Abstraction Layer},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Hardware Abstraction Layer},%
+longplural={Hardware Abstraction Layers},%
+short={HAL},%
+shortplural={HALs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{art}%
+{%
+name={\acronymfont {\glsentryshort {art}}},%
+sort={ART},%
+type={acronym},%
+first={ART},%
+firstplural={ARTs},%
+text={ART},%
+plural={ARTs},%
+description={Android Runtime},%
+descriptionplural={Android Runtime},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Android Runtime},%
+longplural={Android Runtimes},%
+short={ART},%
+shortplural={ARTs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{apk}%
+{%
+name={\acronymfont {\glsentryshort {apk}}},%
+sort={APK},%
+type={acronym},%
+first={APK},%
+firstplural={APKs},%
+text={APK},%
+plural={APKs},%
+description={Android Package},%
+descriptionplural={Android Package},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Android Package},%
+longplural={Android Packages},%
+short={APK},%
+shortplural={APKs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{dex}%
+{%
+name={\acronymfont {\glsentryshort {dex}}},%
+sort={DEX},%
+type={acronym},%
+first={DEX},%
+firstplural={DEXs},%
+text={DEX},%
+plural={DEXs},%
+description={Dalvik Executable},%
+descriptionplural={Dalvik Executable},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Dalvik Executable},%
+longplural={Dalvik Executables},%
+short={DEX},%
+shortplural={DEXs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{abi}%
+{%
+name={\acronymfont {\glsentryshort {abi}}},%
+sort={ABI},%
+type={acronym},%
+first={ABI},%
+firstplural={ABIs},%
+text={ABI},%
+plural={ABIs},%
+description={Application Binary Interface},%
+descriptionplural={Application Binary Interface},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Application Binary Interface},%
+longplural={Application Binary Interfaces},%
+short={ABI},%
+shortplural={ABIs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{jit}%
+{%
+name={\acronymfont {\glsentryshort {jit}}},%
+sort={JIT},%
+type={acronym},%
+first={JIT},%
+firstplural={JITs},%
+text={JIT},%
+plural={JITs},%
+description={Just-In-Time},%
+descriptionplural={Just-In-Time},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Just-In-Time},%
+longplural={Just-In-Times},%
+short={JIT},%
+shortplural={JITs},%
+counter={page},%
+parent={},%
+%
+}%
+
+\glsdefs@newdocentry{aot}%
+{%
+name={\acronymfont {\glsentryshort {aot}}},%
+sort={AOT},%
+type={acronym},%
+first={AOT},%
+firstplural={AOTs},%
+text={AOT},%
+plural={AOTs},%
+description={Ahead-Of-Time},%
+descriptionplural={Ahead-Of-Time},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Ahead-Of-Time},%
+longplural={Ahead-Of-Times},%
+short={AOT},%
+shortplural={AOTs},%
+counter={page},%
+parent={},%
+%
+}%
+
 \glsdefs@newdocentry{pdr}%
 {%
 name={\acronymfont {\glsentryshort {pdr}}},%

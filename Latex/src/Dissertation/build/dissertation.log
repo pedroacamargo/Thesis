@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  23 DEC 2026 23:48
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  27 DEC 2026 16:48
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1138,16 +1138,35 @@ Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
 \colbreak@box=\box145
 \mc@col@check@num=\count453
 \g__mc_curr_col_int=\count454
-)))
+))) (/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen371
+\lightrulewidth=\dimen372
+\cmidrulewidth=\dimen373
+\belowrulesep=\dimen374
+\belowbottomsep=\dimen375
+\aboverulesep=\dimen376
+\abovetopsep=\dimen377
+\cmidrulesep=\dimen378
+\cmidrulekern=\dimen379
+\defaultaddspace=\dimen380
+\@cmidla=\count455
+\@cmidlb=\count456
+\@aboverulesep=\dimen381
+\@belowrulesep=\dimen382
+\@thisruleclass=\count457
+\@lastruleclass=\count458
+\@thisrulewidth=\dimen383
+)
 \glswrite=\write4
 \glo@main@file=\write5
 \openout5 = `dissertation.glo'.
 
-Package glossaries Info: Writing glossary file dissertation.glo on input line 3.
+Package glossaries Info: Writing glossary file dissertation.glo on input line 17.
 \glo@acronym@file=\write6
 \openout6 = `dissertation.acn'.
 
-Package glossaries Info: Writing glossary file dissertation.acn on input line 3.
+Package glossaries Info: Writing glossary file dissertation.acn on input line 17.
 \dissertation@idxfile=\write7
 \openout7 = `dissertation.idx'.
 
@@ -1160,26 +1179,26 @@ Package csquotes Info: Redefining alias 'default' -> 'english'.
 (build/dissertation.aux)
 \openout1 = `dissertation.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -1187,56 +1206,56 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup7
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 23.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 23.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 23.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 23.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 23.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 23.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 23.
-LaTeX Font Info:    Redeclaring math accent \check on input line 23.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 23.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 23.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 23.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 23.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 23.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 37.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 37.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 37.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 37.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 37.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 37.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 37.
+LaTeX Font Info:    Redeclaring math accent \check on input line 37.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 37.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 37.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 37.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 37.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 23.
+(Font)              `operators' in the math version `normal' on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/NewsGotT.ttf(1)/m/n on input line 23.
+(Font)                  OT1/cmr/m/n --> TU/NewsGotT.ttf(1)/m/n on input line 37.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 23.
+(Font)              `operators' in the math version `bold' on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/NewsGotT.ttf(1)/m/n on input line 23.
+(Font)                  OT1/cmr/bx/n --> TU/NewsGotT.ttf(1)/m/n on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/NewsGotT.ttf(1)/m/n --> TU/NewsGotT.ttf(1)/m/n on input line 23.
+(Font)                  TU/NewsGotT.ttf(1)/m/n --> TU/NewsGotT.ttf(1)/m/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/NewsGotT.ttf(1)/m/it on input line 23.
+(Font)                  OT1/cmr/m/it --> TU/NewsGotT.ttf(1)/m/it on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/NewsGotT.ttf(1)/b/n on input line 23.
+(Font)                  OT1/cmr/bx/n --> TU/NewsGotT.ttf(1)/b/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 23.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 23.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/NewsGotT.ttf(1)/m/n --> TU/NewsGotT.ttf(1)/b/n on input line 23.
+(Font)                  TU/NewsGotT.ttf(1)/m/n --> TU/NewsGotT.ttf(1)/b/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/NewsGotT.ttf(1)/b/it on input line 23.
+(Font)                  OT1/cmr/bx/it --> TU/NewsGotT.ttf(1)/b/it on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 23.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 23.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 37.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1283,12 +1302,12 @@ Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 Package caption Info: supertabular package is loaded.
 Package caption Info: wrapfig package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 23.
+Package hyperref Info: Link coloring ON on input line 37.
  (build/dissertation.out) (build/dissertation.out)
 \@outlinefile=\write8
 \openout8 = `dissertation.out'.
 
-\c@lstlisting=\count455
+\c@lstlisting=\count459
  (build/dissertation.glsdefs) (./covers/Covers.tex
 File: images/logos/UM.jpg Graphic file (type bmp)
 <images/logos/UM.jpg>
@@ -1420,47 +1439,68 @@ Chapter 1.
 Chapter 2.
 [5
 
-] [6] [7] [8] [9] [10]) (./chapters/ProblemAndThreatModel.tex [11]
+] [6] [7] [8] [9] [10]
+File: images/android-stack_2x.png Graphic file (type bmp)
+<images/android-stack_2x.png>
+ [11]
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 270.
+
+
+Package natbib Warning: Citation `androidApplicationSandbox' on page 12 undefined on input line 309.
+
+[12]
+Underfull \hbox (badness 2478) in paragraph at lines 352--352
+[]|[][][]\TU/NewsGotT.ttf(1)/b/n/12 DEX[][] \TU/NewsGotT.ttf(1)/m/n/12 bytecode. Additional files may appear as \TU/lmtt/m/n/12 classes2.dex\TU/NewsGotT.ttf(1)/m/n/12 ,
+ []
+
+[13]
+File: images/apk-validation-process-v4.png Graphic file (type bmp)
+<images/apk-validation-process-v4.png>
+ [14]) (./chapters/ProblemAndThreatModel.tex [15]
 Chapter 3.
 File: images/UM.jpg Graphic file (type bmp)
 <images/UM.jpg>
-) (build/dissertation.bbl [12
+) (build/dissertation.bbl [16
 
-] [13]
-Underfull \hbox (badness 1009) in paragraph at lines 19--22
-[]\TU/NewsGotT.ttf(1)/m/n/12 Android Developers.  PackageManager: hasSigningCertificate, c.  URL [][]$[][][][][] [] [] [] [][][][][][][][][] []
+] [17]
+Underfull \hbox (badness 2980) in paragraph at lines 42--46
+[]\TU/NewsGotT.ttf(1)/m/n/12 Android Developers.  Platform architecture.  [][]$[][][][][] [] [] [] [][][][][][][][][] [] [][][][][][][] [] [][][] [] [][][][][] []
  []
 
+[18
 
-Underfull \hbox (badness 1117) in paragraph at lines 41--45
+]
+Underfull \hbox (badness 1117) in paragraph at lines 77--81
 []\TU/NewsGotT.ttf(1)/m/n/12 Bjorn De Sutter.  A new framework of software obfuscation evaluation criteria.  arXiv preprint
  []
 
-[14
-
-] [15]) [16]
+[19]) [20]
 runsystem(makeindex dissertation.idx)...executed safely (allowed).
 
- (build/dissertation.ind) [17
+ (build/dissertation.ind) [21
 
 
-] (./covers/BackCover.tex [18
+] (./covers/BackCover.tex [22
 
-] [1]) (build/dissertation.aux)
+] [1])
+
+Package natbib Warning: There were undefined citations.
+
+(build/dissertation.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `dissertation.out' has not changed.
-(rerunfilecheck)             Checksum: CB88576E819B1E0875F5EC073AEA5D95;4683.
+(rerunfilecheck)             Checksum: ECF7EBD15E7191C31D4C811B3EA67385;4733.
  ) 
 Here is how much of TeX's memory you used:
- 44864 strings out of 470146
- 953321 string characters out of 5477171
- 1550428 words of memory out of 5000000
- 72703 multiletter control sequences out of 15000+600000
- 636163 words of font info for 101 fonts, out of 8000000 for 9000
+ 45216 strings out of 470146
+ 959448 string characters out of 5477171
+ 1553386 words of memory out of 5000000
+ 73047 multiletter control sequences out of 15000+600000
+ 636171 words of font info for 102 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
- 113i,15n,132p,2606b,593s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 113i,15n,132p,2622b,1072s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on build/dissertation.xdv (29 pages, 358780 bytes).
+Output written on build/dissertation.xdv (33 pages, 456956 bytes).

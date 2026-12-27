@@ -1,36 +1,36 @@
 # Fdb version 4
-["bibtex build/dissertation"] 1798069633.74667 "build/dissertation.aux" "build/dissertation.bbl" "build/dissertation" 1798069729.34057 0
-  "./dissertation.bib" 1798054212.67313 7716 f04b769587aac101796e1266a10d3d9f ""
+["bibtex build/dissertation"] 1798390137.90597 "build/dissertation.aux" "build/dissertation.bbl" "build/dissertation" 1798390140.23605 0
+  "./dissertation.bib" 1798389388.59995 9288 9d7fba08f4e0fe1d48098952df4568a1 ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/natbib/plainnat.bst" 1233624470 26816 ffe5423d2019860bad9f54bc402fac15 ""
-  "build/dissertation.aux" 1798069729.19529 8204 38247a179846b0d521e8f3b7120bfbb8 "xelatex"
+  "build/dissertation.aux" 1798390139.55373 11603 1a775b31d67125a058551b197e010ddd "xelatex"
   (generated)
   "build/dissertation.bbl"
   "build/dissertation.blg"
   (rewritten before read)
-["cusdep acn acr build/dissertation"] 1798068532.22649 "build/dissertation.acn" "build/dissertation.acr" "build/dissertation" 1798069729.34062 0
-  "build/dissertation.acn" 1798069729.19729 644 7312aa80d70e456dc9cdf78b3211846c "xelatex"
+["cusdep acn acr build/dissertation"] 1798389864.27876 "build/dissertation.acn" "build/dissertation.acr" "build/dissertation" 1798390140.23612 0
+  "build/dissertation.acn" 1798390139.55673 2284 3b45f679abcfe9264bd783630e06fa2b "xelatex"
   (generated)
   "build/dissertation.acr"
   (rewritten before read)
-["cusdep glo gls build/dissertation"] 1798067155.41691 "build/dissertation.glo" "build/dissertation.gls" "build/dissertation" 1798069729.34055 0
-  "build/dissertation.glo" 1798069728.99529 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
+["cusdep glo gls build/dissertation"] 1798235494.71716 "build/dissertation.glo" "build/dissertation.gls" "build/dissertation" 1798390140.23601 0
+  "build/dissertation.glo" 1798390139.16977 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
   (generated)
   "build/dissertation.gls"
   (rewritten before read)
-["makeindex build/dissertation.idx"] 1798067155.40251 "build/dissertation.idx" "build/dissertation.ind" "build/dissertation" 1798069729.34049 0
-  "build/dissertation.idx" 1798069728.99629 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
+["makeindex build/dissertation.idx"] 1798235494.69567 "build/dissertation.idx" "build/dissertation.ind" "build/dissertation" 1798390140.23592 0
+  "build/dissertation.idx" 1798390139.17063 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
   (generated)
   "build/dissertation.ilg"
   "build/dissertation.ind"
   (rewritten before read)
-["xdvipdfmx"] 1798069729.29432 "build/dissertation.xdv" "dissertation.pdf" "dissertation" 1798069729.34276 0
-  "build/dissertation.xdv" 1798069729.19729 358780 a1297ba76bd3b27a0e0ad62e16ed02a2 "xelatex"
+["xdvipdfmx"] 1798390139.7247 "build/dissertation.xdv" "dissertation.pdf" "dissertation" 1798390140.23948 0
+  "build/dissertation.xdv" 1798390139.55673 456956 87501f83f25dfd70fe0395c9f6d2ab3b "xelatex"
   (generated)
   "dissertation.pdf"
   (rewritten before read)
-["xelatex"] 1798069728.1353 "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" "build/dissertation.xdv" "dissertation" 1798069729.34064 0
+["xelatex"] 1798390137.96244 "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" "build/dissertation.xdv" "dissertation" 1798390140.23615 0
   "/etc/texmf/web2c/texmf.cnf" 1794078023.30671 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" 1798054294.97302 1924 2e4318596d2ad871ab677f86b75dc4a0 ""
+  "/home/mutante/Cybersec/Personal/Projects/Thesis/Latex/src/Dissertation/dissertation.tex" 1798237152.20831 2188 b724721a6dc03d68ce2ac1e8ad6f9802 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136768653 1528 f853c4d1b4e0550255e02831fdc8496f ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -155,6 +155,7 @@
   "/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty" 1738182759 5048 0270515b828149155424600fd2d58ac5 ""
   "/usr/share/texlive/texmf-dist/tex/latex/base/report.cls" 1748806692 23203 f495085ac76be4e20c5e1e88646a241e ""
   "/usr/share/texlive/texmf-dist/tex/latex/base/size12.clo" 1748806692 8449 8dc66c6c313c8eb2d774af83bca435dd ""
+  "/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty" 1579038678 6078 f1cb470c9199e7110a27851508ed7a5c ""
   "/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty" 1696191071 56128 c2ccf1a29d78c33bc553880402e4fb9a ""
   "/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty" 1696191071 72619 ee90b6612147680fd73c3b1406a74245 ""
   "/usr/share/texlive/texmf-dist/tex/latex/caption/ltcaption.sty" 1645391520 7418 021d7c4eb11bde94592761855a3d046e ""
@@ -277,25 +278,27 @@
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1769369718 41603 27f93b3067076450172040dcd57ca8b3 ""
   "/usr/share/texmf/web2c/texmf.cnf" 1769369718 41603 27f93b3067076450172040dcd57ca8b3 ""
   "/var/lib/texmf/web2c/xetex/xelatex.fmt" 1797855849 4458117 598378f9d9156c9fb56672ebff4e3412 ""
-  "build/dissertation.acr" 1798068532.24263 1062 462aacb5c3ea8670b1dca87633308ab0 "cusdep acn acr build/dissertation"
-  "build/dissertation.aux" 1798069729.19529 8204 38247a179846b0d521e8f3b7120bfbb8 "xelatex"
-  "build/dissertation.bbl" 1798069633.76357 7504 8c99b943894e752adc84446db0f3fea1 "bibtex build/dissertation"
-  "build/dissertation.gls" 1798068532.24326 6 9f404503043ec80c08484be9f659189e "cusdep glo gls build/dissertation"
-  "build/dissertation.glsdefs" 1798069729.19729 3002 c928bf1c7f83f0b563eb0a148382ea0c "xelatex"
-  "build/dissertation.ind" 1798067155.41448 0 d41d8cd98f00b204e9800998ecf8427e "makeindex build/dissertation.idx"
-  "build/dissertation.lof" 1798069729.19729 177 818eddeba0c9bc46c6c90692c12edde0 "xelatex"
-  "build/dissertation.lot" 1798069729.19729 304 5e8e5fb5a19ac3bb67ec2192e178762c "xelatex"
-  "build/dissertation.out" 1798069729.19629 4683 cb88576e819b1e0875f5ec073aea5d95 "xelatex"
-  "build/dissertation.toc" 1798069729.19729 2311 a95324b4c658e9081e6d1c5f82905ce3 "xelatex"
+  "build/dissertation.acr" 1798389864.31016 2042 19c2a0a399adb1232274987baf2d4d5e "cusdep acn acr build/dissertation"
+  "build/dissertation.aux" 1798390139.55373 11603 1a775b31d67125a058551b197e010ddd "xelatex"
+  "build/dissertation.bbl" 1798390137.95103 8991 e5e3ed8b772618762b24705c0a50274b "bibtex build/dissertation"
+  "build/dissertation.gls" 1798389864.31132 6 9f404503043ec80c08484be9f659189e "cusdep glo gls build/dissertation"
+  "build/dissertation.glsdefs" 1798390139.55673 6418 dafa1f83504cb0e64bb981b49b498e79 "xelatex"
+  "build/dissertation.ind" 1798235494.71526 0 d41d8cd98f00b204e9800998ecf8427e "makeindex build/dissertation.idx"
+  "build/dissertation.lof" 1798390139.55673 401 154742565a4b46c70f8458851d403d11 "xelatex"
+  "build/dissertation.lot" 1798390139.55673 599 a6160e433df636363ea5e30b534b82db "xelatex"
+  "build/dissertation.out" 1798390139.55573 4733 ecf7ebd15e7191c31d4c811b3ea67385 "xelatex"
+  "build/dissertation.toc" 1798390139.55673 2520 6473d6bb58e7b3e7426e3cad92b205b7 "xelatex"
   "chapters/Introduction.tex" 1798064657.14642 7477 5b3d05c70dbca7ed1d32253dadedeb82 ""
   "chapters/ProblemAndThreatModel.tex" 1798054389.30418 2122 21987880a341d2dd1be668b73a0356ad ""
-  "chapters/StateOfTheArt.tex" 1798069727.93989 19176 f1343608f88b4db8572d7c1ee443633a ""
+  "chapters/StateOfTheArt.tex" 1798390135.80015 30436 e43d2753c925f3ad1364d83140b4ba71 ""
   "covers/BackCover.tex" 1797858105.75897 323 177e8fde00065a996b082ac96a0b4f68 ""
   "covers/Covers.tex" 1797855329.68541 677 665ca2fcded7ed2ca80a6058b73cc11b ""
   "dissertation.sty" 1797855329.68585 4144 b5bc6cf2f7b9cca40bf01b2e8349f0a8 ""
-  "dissertation.tex" 1798054294.97302 1924 2e4318596d2ad871ab677f86b75dc4a0 ""
+  "dissertation.tex" 1798237152.20831 2188 b724721a6dc03d68ce2ac1e8ad6f9802 ""
   "images/CCBY.png" 1797855329.68651 5980 c0073af0ea68a8a57ddd233bb3891625 ""
   "images/UM.jpg" 1797855329.68766 68370 339f740ea56b0084807d1f1bbb1aad52 ""
+  "images/android-stack_2x.png" 1798232738.82853 101554 83cc75522739ebbd49ec380db43533eb ""
+  "images/apk-validation-process-v4.png" 1798389830.31009 75073 d27248b3973e7292bfda274bc5333310 ""
   "images/logos/EE.jpg" 1797855329.68856 82672 9f13d02b3acd9912b15e3d5bcdba9b8d ""
   "images/logos/UM.jpg" 1797855329.69054 68370 339f740ea56b0084807d1f1bbb1aad52 ""
   "images/logosB/EE.jpg" 1797855329.69122 51930 c5f1b9d749d9bcb16eaa25f175a2d4f8 ""

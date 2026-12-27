@@ -3,49 +3,54 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: dissertation.aux
 The style file: plainnat.bst
 Database file #1: dissertation.bib
+Warning--I didn't find a database entry for "androidApplicationSandbox"
+Warning--empty year in androidApkAnalyzer
+Warning--empty year in androidAppSigning
+Warning--empty year in androidApplicationFundamentals
 Warning--empty year in androidKeystore
 Warning--empty year in androidR8
 Warning--empty year in androidSigningCertificate
+Warning--empty year in androidArtConfiguration
 Warning--empty year in owaspMastg
-You've used 21 entries,
+You've used 27 entries,
             2773 wiz_defined-function locations,
-            740 strings with 9396 characters,
-and the built_in function-call counts, 11117 in all, are:
-= -- 961
-> -- 818
-< -- 10
-+ -- 278
-- -- 255
-* -- 967
-:= -- 1754
-add.period$ -- 82
-call.type$ -- 21
-change.case$ -- 148
-chr.to.int$ -- 19
-cite$ -- 46
-duplicate$ -- 432
-empty$ -- 787
-format.name$ -- 278
-if$ -- 2291
-int.to.chr$ -- 3
+            768 strings with 10286 characters,
+and the built_in function-call counts, 12953 in all, are:
+= -- 1128
+> -- 878
+< -- 16
++ -- 305
+- -- 273
+* -- 1058
+:= -- 2032
+add.period$ -- 106
+call.type$ -- 27
+change.case$ -- 172
+chr.to.int$ -- 22
+cite$ -- 62
+duplicate$ -- 522
+empty$ -- 979
+format.name$ -- 302
+if$ -- 2686
+int.to.chr$ -- 6
 int.to.str$ -- 1
 missing$ -- 14
-newline$ -- 130
-num.names$ -- 84
-pop$ -- 292
+newline$ -- 166
+num.names$ -- 108
+pop$ -- 377
 preamble$ -- 1
-purify$ -- 127
+purify$ -- 145
 quote$ -- 0
-skip$ -- 366
+skip$ -- 421
 stack$ -- 0
-substring$ -- 271
-swap$ -- 50
+substring$ -- 283
+swap$ -- 61
 text.length$ -- 4
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 231
-warning$ -- 4
-while$ -- 84
+type$ -- 297
+warning$ -- 8
+while$ -- 102
 width$ -- 0
-write$ -- 308
-(There were 4 warnings)
+write$ -- 391
+(There were 9 warnings)

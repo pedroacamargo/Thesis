@@ -17,6 +17,7 @@
 \HyPL@Entry{1<</S/D>>}
 \HyPL@Entry{2<</S/D>>}
 \HyPL@Entry{3<</S/r>>}
+\citation{P004}
 \HyPL@Entry{10<</S/D>>}
 \@writefile{toc}{\contentsline {part}{I\hspace  {1em}Introductory Material}{1}{part.1}\protected@file@percent }
 \citation{P001,P002,androidSigningCertificate,androidKeystore}
@@ -71,47 +72,88 @@
 \newlabel{subsec:indistinguishability-obfuscation@cref}{{[subsection][3][2,2]2.2.3}{[1][9][]9}{}{}{}}
 \citation{P001}
 \citation{P001}
-\citation{androidSigningCertificate}
+\citation{androidDevelopers2024PlatformArchitecture}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.2.4}R8}{10}{subsection.2.2.4}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.2.5}Tamper-Proofing}{10}{subsection.2.2.5}\protected@file@percent }
 \newlabel{subsec:tamper-proofing}{{2.2.5}{10}{Tamper-Proofing}{subsection.2.2.5}{}}
 \newlabel{subsec:tamper-proofing@cref}{{[subsection][5][2,2]2.2.5}{[1][10][]10}{}{}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {2.3}APK Signing and Local Integrity Verification}{11}{section.2.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.4}Local Data Confidentiality and Android Keystore}{11}{section.2.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.5}Empirical Evaluation of Client-Side Protections}{11}{section.2.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.6}Summary of the State of the Art}{11}{section.2.6}\protected@file@percent }
+\citation{androidDevelopers2024PlatformArchitecture}
+\citation{androidDevelopers2024PlatformArchitecture}
+\citation{P004}
+\@writefile{toc}{\contentsline {section}{\numberline {2.3}Android Overview}{11}{section.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.1}Android Architecture}{11}{subsection.2.3.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Android platform architecture}}{11}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:android-platform-architecture}{{1}{11}{Android platform architecture}{figure.caption.10}{}}
+\newlabel{fig:android-platform-architecture@cref}{{[figure][1][]1}{[1][11][]11}{}{}{}}
+\citation{androidDevelopers2024PlatformArchitecture,androidArtConfiguration}
+\citation{androidDevelopers2024PlatformArchitecture}
+\citation{androidApplicationSandbox}
+\newlabel{lst:smali-example}{{2.1}{12}{Smali representation of a method that returns the integer 1}{lstlisting.2.1}{}}
+\newlabel{lst:smali-example@cref}{{[listing][1][2]2.1}{[1][12][]12}{}{}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {2.1}{\ignorespaces Smali representation of a method that returns the integer 1}}{12}{lstlisting.2.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces DEX encoding of the instructions in Listing~\ref {lst:smali-example}}}{12}{table.caption.11}\protected@file@percent }
+\newlabel{tab:dex-encoding}{{2}{12}{DEX encoding of the instructions in Listing~\ref {lst:smali-example}}{table.caption.11}{}}
+\newlabel{tab:dex-encoding@cref}{{[table][2][]2}{[1][12][]12}{}{}{}}
+\citation{androidDevelopers2026Abis}
+\citation{androidApplicationFundamentals,androidApkAnalyzer}
+\citation{P004}
+\citation{P004}
+\citation{androidApplicationFundamentals}
+\citation{androidAppSigning}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.2}Android Application Packaging}{13}{subsection.2.3.2}\protected@file@percent }
+\citation{androidAppSigning}
+\citation{androidAppSigning}
+\citation{androidAppSigning}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Representative structure of an Android application package \cite  {P004}}}{14}{table.caption.12}\protected@file@percent }
+\newlabel{tab:apk-structure}{{3}{14}{Representative structure of an Android application package \cite {P004}}{table.caption.12}{}}
+\newlabel{tab:apk-structure@cref}{{[table][3][]3}{[1][13][]14}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.3}Android Application Signing}{14}{subsection.2.3.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces APK validation process in scheme v4}}{15}{figure.caption.13}\protected@file@percent }
+\newlabel{fig:apk-validation-process-v4}{{2}{15}{APK validation process in scheme v4}{figure.caption.13}{}}
+\newlabel{fig:apk-validation-process-v4@cref}{{[figure][2][]2}{[1][14][]15}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.4}Android Analysis Tools}{15}{section.2.4}\protected@file@percent }
+\newlabel{sec:android-analysis-tools}{{2.4}{15}{Android Analysis Tools}{section.2.4}{}}
+\newlabel{sec:android-analysis-tools@cref}{{[section][4][2]2.4}{[1][14][]15}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.1}Static Analysis}{15}{subsection.2.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.2}Dynamic Analysis}{15}{subsection.2.4.2}\protected@file@percent }
 \bibstyle{plainnat}
 \citation{*}
 \bibdata{dissertation}
-\@writefile{toc}{\contentsline {chapter}{\numberline {3}Problem Definition and Threat Model}{12}{chapter.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {3}Problem Definition and Threat Model}{16}{chapter.3}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\@writefile{toc}{\contentsline {section}{\numberline {3.1}Threat Model}{12}{section.3.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {3.2}Proposed Testbed and Evaluation Methodology}{12}{section.3.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {3.3}Planned Schedule}{12}{section.3.3}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Activities Plan}}{12}{table.caption.10}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Caption}}{13}{figure.caption.11}\protected@file@percent }
-\bibcite{androidKeystore}{{1}{a}{{Android Developers}}{{}}}
-\bibcite{androidR8}{{2}{b}{{Android Developers}}{{}}}
-\bibcite{androidSigningCertificate}{{3}{c}{{Android Developers}}{{}}}
-\bibcite{B002}{{4}{2001}{{Barak et~al.}}{{Barak, Goldreich, Impagliazzo, Rudich, Sahai, Vadhan, and Yang}}}
-\bibcite{B001}{{5}{1997}{{Collberg et~al.}}{{Collberg, Thomborson, and Low}}}
-\bibcite{P001}{{6}{2002}{{Collberg and Thomborson}}{{}}}
-\bibcite{B004}{{7}{2025}{{De~Sutter}}{{}}}
-\bibcite{P008}{{8}{2021}{{Ebad et~al.}}{{Ebad, Darem, and Abawajy}}}
-\bibcite{P011}{{9}{2022}{{Guo et~al.}}{{Guo, Liu, Zhang, Hu, and Lu}}}
-\bibcite{B003}{{10}{2018}{{Haupert et~al.}}{{Haupert, Maier, Schneider, Kirsch, and M{\"u}ller}}}
-\bibcite{P009}{{11}{2018}{{Hosseinzadeh et~al.}}{{Hosseinzadeh, Rauti, Laur{\'e}n, M{\"a}kel{\"a}, Holvitie, Hyrynsalmi, and Lepp{\"a}nen}}}
-\bibcite{P010}{{12}{2017}{{Li et~al.}}{{Li, Bissyand{\'e}, Papadakis, Rasthofer, Bartel, Octeau, Klein, and Traon}}}
-\bibcite{owaspMastg}{{13}{}{{OWASP Foundation}}{{}}}
-\bibcite{P003}{{14}{2024}{{Schleier et~al.}}{{Schleier, Holguera, Beckers, Mueller, Willemsen, and {OWASP community}}}}
-\bibcite{P002}{{15}{2016}{{Schrittwieser et~al.}}{{Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl}}}
-\bibcite{P004}{{16}{2021}{{Sihag et~al.}}{{Sihag, Vardhan, and Singh}}}
-\bibcite{P006}{{17}{2025}{{Steinb{\"o}ck et~al.}}{{Steinb{\"o}ck, Troost, van Beijnum, Seredynski, Bos, Lindorfer, and Continella}}}
-\bibcite{P005}{{18}{2025}{{Sutter et~al.}}{{Sutter, Schrittwieser, Coppens, and Kochberger}}}
-\bibcite{P013}{{19}{2026}{{Wu et~al.}}{{Wu, Liu, Lin, Zhao, Zhou, Wu, and Hong}}}
-\bibcite{P012}{{20}{2020}{{Xu et~al.}}{{Xu, Zhou, Ming, and Lyu}}}
-\bibcite{P007}{{21}{2021}{{Zhang et~al.}}{{Zhang, Breitinger, Luechinger, and O'Shaughnessy}}}
-\@writefile{toc}{\contentsline {part}{II\hspace  {1em}Appendices}{17}{part.2}\protected@file@percent }
-\HyPL@Entry{28<</S/D>>}
-\gdef \@abspage@last{29}
+\@writefile{toc}{\contentsline {section}{\numberline {3.1}Threat Model}{16}{section.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.2}Proposed Testbed and Evaluation Methodology}{16}{section.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.3}Planned Schedule}{16}{section.3.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Activities Plan}}{16}{table.caption.14}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Caption}}{17}{figure.caption.15}\protected@file@percent }
+\bibcite{androidApkAnalyzer}{{1}{a}{{Android Developers}}{{}}}
+\bibcite{androidAppSigning}{{2}{b}{{Android Developers}}{{}}}
+\bibcite{androidApplicationFundamentals}{{3}{c}{{Android Developers}}{{}}}
+\bibcite{androidKeystore}{{4}{d}{{Android Developers}}{{}}}
+\bibcite{androidR8}{{5}{e}{{Android Developers}}{{}}}
+\bibcite{androidSigningCertificate}{{6}{f}{{Android Developers}}{{}}}
+\bibcite{androidDevelopers2024PlatformArchitecture}{{7}{2024}{{Android Developers}}{{}}}
+\bibcite{androidDevelopers2026Abis}{{8}{2026}{{Android Developers}}{{}}}
+\bibcite{androidArtConfiguration}{{9}{}{{Android Open Source Project}}{{}}}
+\bibcite{B002}{{10}{2001}{{Barak et~al.}}{{Barak, Goldreich, Impagliazzo, Rudich, Sahai, Vadhan, and Yang}}}
+\bibcite{B001}{{11}{1997}{{Collberg et~al.}}{{Collberg, Thomborson, and Low}}}
+\bibcite{P001}{{12}{2002}{{Collberg and Thomborson}}{{}}}
+\bibcite{B004}{{13}{2025}{{De~Sutter}}{{}}}
+\bibcite{P008}{{14}{2021}{{Ebad et~al.}}{{Ebad, Darem, and Abawajy}}}
+\bibcite{P011}{{15}{2022}{{Guo et~al.}}{{Guo, Liu, Zhang, Hu, and Lu}}}
+\bibcite{B003}{{16}{2018}{{Haupert et~al.}}{{Haupert, Maier, Schneider, Kirsch, and M{\"u}ller}}}
+\bibcite{P009}{{17}{2018}{{Hosseinzadeh et~al.}}{{Hosseinzadeh, Rauti, Laur{\'e}n, M{\"a}kel{\"a}, Holvitie, Hyrynsalmi, and Lepp{\"a}nen}}}
+\bibcite{P010}{{18}{2017}{{Li et~al.}}{{Li, Bissyand{\'e}, Papadakis, Rasthofer, Bartel, Octeau, Klein, and Traon}}}
+\bibcite{owaspMastg}{{19}{}{{OWASP Foundation}}{{}}}
+\bibcite{P003}{{20}{2024}{{Schleier et~al.}}{{Schleier, Holguera, Beckers, Mueller, Willemsen, and {OWASP community}}}}
+\bibcite{P002}{{21}{2016}{{Schrittwieser et~al.}}{{Schrittwieser, Katzenbeisser, Kinder, Merzdovnik, and Weippl}}}
+\bibcite{P004}{{22}{2021}{{Sihag et~al.}}{{Sihag, Vardhan, and Singh}}}
+\bibcite{P006}{{23}{2025}{{Steinb{\"o}ck et~al.}}{{Steinb{\"o}ck, Troost, van Beijnum, Seredynski, Bos, Lindorfer, and Continella}}}
+\bibcite{P005}{{24}{2025}{{Sutter et~al.}}{{Sutter, Schrittwieser, Coppens, and Kochberger}}}
+\bibcite{P013}{{25}{2026}{{Wu et~al.}}{{Wu, Liu, Lin, Zhao, Zhou, Wu, and Hong}}}
+\bibcite{P012}{{26}{2020}{{Xu et~al.}}{{Xu, Zhou, Ming, and Lyu}}}
+\bibcite{P007}{{27}{2021}{{Zhang et~al.}}{{Zhang, Breitinger, Luechinger, and O'Shaughnessy}}}
+\@writefile{toc}{\contentsline {part}{II\hspace  {1em}Appendices}{21}{part.2}\protected@file@percent }
+\HyPL@Entry{32<</S/D>>}
+\gdef \@abspage@last{33}
