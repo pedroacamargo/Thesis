@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  27 DEC 2026 16:48
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025/Debian) (preloaded format=xelatex 2026.12.21)  30 DEC 2026 19:42
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1456,31 +1456,33 @@ Underfull \hbox (badness 2478) in paragraph at lines 352--352
 [13]
 File: images/apk-validation-process-v4.png Graphic file (type bmp)
 <images/apk-validation-process-v4.png>
- [14]) (./chapters/ProblemAndThreatModel.tex [15]
+ [14] [15]) (./chapters/ProblemAndThreatModel.tex [16]
 Chapter 3.
 File: images/UM.jpg Graphic file (type bmp)
 <images/UM.jpg>
-) (build/dissertation.bbl [16
+) (build/dissertation.bbl [17
 
-] [17]
+] [18]
 Underfull \hbox (badness 2980) in paragraph at lines 42--46
 []\TU/NewsGotT.ttf(1)/m/n/12 Android Developers.  Platform architecture.  [][]$[][][][][] [] [] [] [][][][][][][][][] [] [][][][][][][] [] [][][] [] [][][][][] []
  []
 
-[18
+[19
 
 ]
 Underfull \hbox (badness 1117) in paragraph at lines 77--81
 []\TU/NewsGotT.ttf(1)/m/n/12 Bjorn De Sutter.  A new framework of software obfuscation evaluation criteria.  arXiv preprint
  []
 
-[19]) [20]
+[20]) [21]
 runsystem(makeindex dissertation.idx)...executed safely (allowed).
 
- (build/dissertation.ind) [21
+ (build/dissertation.ind) [22
 
 
-] (./covers/BackCover.tex [22
+] (./covers/BackCover.tex [23
+
+] [24
 
 ] [1])
 
@@ -1497,10 +1499,10 @@ Package rerunfilecheck Info: File `dissertation.out' has not changed.
 Here is how much of TeX's memory you used:
  45216 strings out of 470146
  959448 string characters out of 5477171
- 1553386 words of memory out of 5000000
+ 1552386 words of memory out of 5000000
  73047 multiletter control sequences out of 15000+600000
  636171 words of font info for 102 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
  113i,15n,132p,2622b,1072s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on build/dissertation.xdv (33 pages, 456956 bytes).
+Output written on build/dissertation.xdv (35 pages, 490272 bytes).

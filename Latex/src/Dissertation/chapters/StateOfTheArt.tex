@@ -390,20 +390,65 @@ different forms of code and data it contains.
 
 \subsection{Static Analysis}
 
+\emph{APK Analyzer} provides an inventory of the files in an APK and reports their contribution to package size. It also exposes the packaged manifest and the structure of the DEX files. In the Kouci testbed evaluation, it can be used to \textbf{compare the baseline} and \textbf{protected builds} and identify whether size differences come from DEX files, native libraries, resources or
+assets \cite{androidApkAnalyzer}.
+
+\emph{Apktool} decodes the compiled manifest and resources and disassembles \gls{dex}
+bytecode into Smali. Smali makes it possible to inspect individual
+instructions, registers and branches. It can therefore be used to
+compare how selected methods are represented across Kouci builds,
+including builds produced with different R8 configurations.
+
+\emph{JADX} decompiles 
+\gls{dex} bytecode into a Java-like representation. This view
+helps the analyst navigate classes and follow method calls before
+examining particular instructions in Smali. The reconstructed code may
+contain inaccuracies, especially where optimisation or obfuscation has
+transformed the original structure. Findings that depend on the exact
+behaviour of an instruction should therefore be checked against the
+disassembly.
+
+\emph{Ghidra} disassembles and decompiles native machine code. It can be used
+to inspect shared libraries packaged under \texttt{lib/<ABI>/} and to
+identify functions, imported symbols and references to embedded data.
+Its relevance to the evaluation depends on whether the selected Kouci
+build places application logic in native code and which \gls{abi} is used
+for the test.
+
+The Android SDK's \texttt{apksigner} utility can verify APK signatures
+and report signing certificate information. It can be used to record the
+signing configuration of each test build. This establishes package
+signing information. The application's own licence validation is
+evaluated through its behaviour.
+
 \subsection{Dynamic Analysis}
 
-% In the Kouci testbed, platform-level signature verification
-% establishes the integrity and signing identity of the installed
-% package. Access to paid functionality is governed by a separate
-% licence decision made by the application. For each experimental
-% build, the evaluation records the signing certificate fingerprint
-% and the signature schemes used. If a build verifies its signing
-% certificate at runtime, that check is documented as part of the
-% application's integrity protection.
+\emph{Android Debug Bridge (ADB)} provides a communication channel between
+the analysis workstation and the test device. It can be used to install
+the selected build, record device information and collect logs through
+\emph{Logcat}. For Kouci, these facilities support repeatable runs of offline
+workflows and collection of diagnostic events exposed by the test build.
+The available observations depend on the device configuration and the
+application's logging and debugging settings.
 
-% \section{APK Signing and Local Integrity Verification}
+The \emph{Android Studio profiler} can be used to observe CPU and memory activity during
+defined workloads, such as application startup or loading a scouting
+dataset. Comparisons between builds should use the same device, dataset
+and sequence of actions. The evaluation should record the profiling
+configuration and the conditions under which each measurement was
+collected.
 
-% Explain Android’s platform-level APK signature verification and the purpose of an app checking its own signing certificate against an expected identity. Review what assurance a local check is intended to provide and the assumptions that limit it.
+The \emph{SQLite shell} can be used to inspect the schema, tables and records
+of authorised test databases and fixtures. In the Kouci evaluation, it
+can verify that the baseline and protected builds process equivalent
+datasets and that the application preserves the expected records across
+test runs.
+
+\emph{Frida} is a dynamic instrumentation toolkit that supports the observation
+of managed and native code at runtime. It can trace selected function
+calls and record their arguments and return values. The resulting trace
+describes the execution paths exercised by the chosen test inputs.
+
 
 % \section{Local Data Confidentiality and Android Keystore}
 
